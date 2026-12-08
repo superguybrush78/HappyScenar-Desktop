@@ -1,0 +1,313 @@
+/* HappyScenar — 06-director-copilot.css : V145 Copilote Réalisateur (Plan, Lumière, Caméra, Prompts 1-Clic & Aide Scénario) */
+
+.dc-modal-box {
+    max-width: 1140px !important;
+    width: min(1140px, calc(100vw - 24px));
+    max-height: 92dvh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 0 !important;
+}
+.dc-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 16px;
+    border-bottom: 1px solid var(--ui-hairline);
+    flex-shrink: 0;
+    flex-wrap: wrap;
+}
+.dc-head h3 {
+    margin: 0;
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+.dc-stage-preview {
+    max-height: 230px;
+}
+.dc-tabs {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    background: var(--ui-surface-0);
+    border: 1px solid var(--ui-hairline);
+    border-radius: var(--ui-radius-md);
+    padding: 3px;
+}
+.dc-tab-btn {
+    background: transparent;
+    border: 1px solid transparent;
+    color: var(--text-muted);
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+.dc-tab-btn:hover {
+    color: var(--text-main);
+    background: var(--ui-glass-hover);
+}
+.dc-tab-btn.active {
+    background: var(--ui-accent-soft);
+    border-color: var(--ui-accent-border);
+    color: var(--ui-accent-text);
+}
+.dc-scene-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 8px 18px;
+    background: var(--ui-surface-0);
+    border-bottom: 1px solid var(--ui-hairline);
+    flex-shrink: 0;
+}
+.dc-scene-bar select {
+    max-width: 420px;
+    font-size: 0.8rem !important;
+    padding: 5px 9px !important;
+}
+.dc-body {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 16px 18px;
+}
+.dc-grid-2 {
+    display: grid;
+    grid-template-columns: minmax(320px, 1.05fr) minmax(340px, 1.15fr);
+    gap: 16px;
+    align-items: start;
+}
+.dc-panel {
+    background: var(--ui-surface-0);
+    border: 1px solid var(--ui-hairline);
+    border-radius: var(--ui-radius-md);
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.dc-panel-title {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+}
+
+/* Aperçu Cinéma 16:9 SVG en direct */
+.dc-stage-preview {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: var(--ui-radius-md);
+    overflow: hidden;
+    border: 1px solid var(--ui-hairline-strong);
+    background: #070a10;
+    position: relative;
+    box-shadow: var(--ui-shadow-md);
+}
+.dc-stage-preview svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+.dc-stage-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.dc-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 3px 8px;
+    border-radius: 99px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--ui-hairline-strong);
+    color: var(--text-main);
+    white-space: nowrap;
+}
+.dc-badge.is-accent {
+    background: var(--ui-accent-soft);
+    border-color: var(--ui-accent-border);
+    color: var(--ui-accent-text);
+}
+
+/* Presets d'intention 1-clic */
+.dc-preset-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.dc-preset-btn {
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid var(--ui-hairline-strong);
+    color: var(--text-main);
+    border-radius: 99px;
+    padding: 5px 11px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.14s ease;
+}
+.dc-preset-btn:hover,
+.dc-preset-btn.active {
+    background: var(--ui-accent-soft);
+    border-color: var(--ui-accent-border);
+    color: var(--ui-accent-text);
+}
+
+/* Grille 8 Setups Lumière */
+.dc-light-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+}
+.dc-light-card {
+    text-align: left;
+    background: var(--bg-panel);
+    border: 1px solid var(--ui-hairline);
+    border-radius: var(--ui-radius-sm);
+    padding: 8px 9px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+.dc-light-card:hover {
+    background: var(--ui-glass-hover);
+    border-color: var(--ui-hairline-strong);
+}
+.dc-light-card.active {
+    background: var(--ui-accent-soft);
+    border-color: var(--ui-accent-border);
+}
+.dc-light-swatches {
+    display: flex;
+    gap: 3px;
+}
+.dc-light-swatches span {
+    width: 14px;
+    height: 6px;
+    border-radius: 3px;
+    display: inline-block;
+}
+.dc-light-name {
+    font-size: 0.77rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+.dc-light-sub {
+    font-size: 0.69rem;
+    color: var(--text-muted);
+    line-height: 1.3;
+}
+
+/* Contrôles Caméra */
+.dc-cam-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+.dc-cam-grid label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 4px;
+}
+
+/* Prompts 1-clic */
+.dc-prompts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+.dc-prompt-card {
+    background: var(--ui-surface-0);
+    border: 1px solid var(--ui-hairline-strong);
+    border-radius: var(--ui-radius-md);
+    padding: 11px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.dc-prompt-card textarea {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.77rem !important;
+    line-height: 1.48 !important;
+    min-height: 118px;
+    resize: vertical;
+}
+
+/* Cartes Aide au scénario */
+.dc-idea-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.dc-idea-card {
+    background: var(--bg-panel);
+    border: 1px solid var(--ui-hairline);
+    border-radius: var(--ui-radius-sm);
+    padding: 9px 11px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.dc-idea-card p {
+    margin: 0;
+    font-size: 0.81rem;
+    line-height: 1.45;
+    color: var(--text-main);
+}
+.dc-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+    padding: 11px 18px;
+    border-top: 1px solid var(--ui-hairline);
+    background: var(--bg-panel);
+    flex-shrink: 0;
+}
+
+/* Mini carte Mise en scène dans l'Inspecteur */
+.ws-dc-mini-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+.ws-dc-mini-badges span {
+    font-size: 0.69rem;
+    padding: 2px 6px;
+    border-radius: 99px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--ui-hairline);
+    color: var(--text-main);
+}
+
+@media (max-width: 920px) {
+    .dc-grid-2,
+    .dc-prompts-grid,
+    .dc-light-grid,
+    .dc-cam-grid {
+        grid-template-columns: 1fr;
+    }
+}

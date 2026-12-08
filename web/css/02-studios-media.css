@@ -1,0 +1,1675 @@
+/* HappyScenar — 02-studios-media.css : Studios Personnage, SP-Studio, 3D, Dialogues, Musique & Ponts IA (V31-V61) */
+
+        /* =====================================================
+           V31 : ICÔNE COPIER AMÉLIORÉE & STUDIO PROMPTS IA
+           ===================================================== */
+        .btn-copy-icon {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: var(--bg-card);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 4px 9px;
+            border-radius: 5px;
+            font-size: 0.76rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.18s ease;
+        }
+        .btn-copy-icon svg {
+            width: 14px;
+            height: 14px;
+            flex-shrink: 0;
+        }
+        .btn-copy-icon:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+            background: rgba(212, 175, 55, 0.1);
+        }
+        .btn-copy-icon.copied {
+            border-color: #10b981;
+            color: #34d399;
+            background: rgba(16, 185, 129, 0.15);
+        }
+        .prompt-studio-controls {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+        .prompt-studio-controls label {
+            display: block;
+            font-size: 0.76rem;
+            color: var(--text-muted);
+            margin-bottom: 4px;
+            font-weight: 600;
+        }
+        .prompt-studio-controls select {
+            padding: 7px 8px;
+            font-size: 0.84rem;
+        }
+
+
+        /* =====================================================
+           V32 : STUDIO CRÉATION DE PERSONNAGE (LISTES DÉROULANTES)
+           ===================================================== */
+        .char-studio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+        .char-studio-field label {
+            display: block;
+            font-size: 0.76rem;
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        .char-studio-field select,
+        .char-studio-field input {
+            padding: 7px 9px;
+            font-size: 0.84rem;
+        }
+        .char-studio-summary {
+            background: var(--bg-dark);
+            border: 1px solid var(--border);
+            border-left: 3px solid var(--accent);
+            border-radius: 6px;
+            padding: 10px 12px;
+            margin-bottom: 10px;
+            font-size: 0.84rem;
+            color: var(--text-main);
+            line-height: 1.45;
+        }
+
+
+        /* =====================================================
+           V33 : GÉNÉRATEUR D'AVATAR & BIBLIOTHÈQUE D'IMAGES
+           ===================================================== */
+        .char-studio-layout {
+            display: grid;
+            grid-template-columns: 270px 1fr;
+            gap: 18px;
+            align-items: start;
+        }
+        .avatar-studio-col {
+            background: var(--bg-dark);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .avatar-live-frame {
+            width: 190px;
+            height: 225px;
+            border-radius: 10px;
+            border: 2px solid var(--accent);
+            background: #0d1015;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.45);
+        }
+        .avatar-live-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .avatar-mode-tabs {
+            display: flex;
+            gap: 4px;
+            width: 100%;
+            margin: 8px 0;
+        }
+        .avatar-mode-btn {
+            flex: 1;
+            background: var(--bg-card);
+            color: var(--text-muted);
+            border: 1px solid var(--border);
+            padding: 5px 4px;
+            border-radius: 5px;
+            font-size: 0.72rem;
+            font-weight: 600;
+            cursor: pointer;
+            text-align: center;
+        }
+        .avatar-mode-btn.active {
+            background: var(--accent);
+            color: #121417;
+            border-color: var(--accent);
+        }
+        .avatar-lib-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 6px;
+            width: 100%;
+            max-height: 245px;
+            overflow-y: auto;
+            padding: 4px 2px;
+        }
+        .avatar-lib-item {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            border-radius: 6px;
+            border: 2px solid var(--border);
+            background: var(--bg-panel);
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.15s, border-color 0.15s;
+            padding: 0;
+        }
+        .avatar-lib-item:hover, .avatar-lib-item.selected {
+            border-color: var(--accent);
+            transform: scale(1.04);
+        }
+        .avatar-lib-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .cs-section-title {
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: var(--accent);
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 4px;
+            margin: 10px 0 8px 0;
+            font-weight: 700;
+        }
+        .cs-section-title:first-child { margin-top: 0; }
+        @media (max-width: 820px) {
+            .char-studio-layout { grid-template-columns: 1fr; }
+            .avatar-lib-grid { grid-template-columns: repeat(4, 1fr); }
+        }
+
+
+        /* =====================================================
+           V34 : CRÉATEUR DE PERSONNAGE MODÈLE SP-STUDIO
+           ===================================================== */
+        .sp-studio-modal-box {
+            max-width: 1020px !important;
+            max-height: 94vh;
+            overflow-y: auto;
+            border-color: var(--accent);
+        }
+        .sp-studio-layout {
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            gap: 18px;
+            align-items: start;
+        }
+        .sp-stage-panel {
+            background: var(--bg-dark);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 14px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+        }
+        .sp-canvas-frame {
+            width: 280px;
+            height: 280px;
+            border-radius: 12px;
+            border: 2.5px solid var(--accent);
+            background: #161b22;
+            overflow: hidden;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+        }
+        .sp-canvas-frame img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: contain;
+        }
+        .sp-controls-panel {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            min-width: 0;
+        }
+        .sp-cat-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .sp-cat-tab {
+            background: var(--bg-card);
+            color: var(--text-muted);
+            border: 1px solid var(--border);
+            padding: 6px 10px;
+            border-radius: 8px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            transition: all 0.15s ease;
+        }
+        .sp-cat-tab:hover {
+            border-color: var(--accent);
+            color: var(--text-main);
+        }
+        .sp-cat-tab.active {
+            background: var(--accent);
+            color: #121417;
+            border-color: var(--accent);
+        }
+        .sp-items-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+            gap: 8px;
+            background: var(--bg-dark);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 10px;
+            max-height: 270px;
+            overflow-y: auto;
+        }
+        .sp-item-tile {
+            background: var(--bg-panel);
+            border: 2px solid var(--border);
+            border-radius: 8px;
+            padding: 5px;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            transition: transform 0.14s ease, border-color 0.14s ease;
+        }
+        .sp-item-tile:hover {
+            border-color: var(--accent);
+            transform: translateY(-2px);
+        }
+        .sp-item-tile.selected {
+            border-color: var(--accent);
+            background: rgba(212, 175, 55, 0.16);
+            box-shadow: 0 0 0 1px var(--accent);
+        }
+        .sp-item-tile img {
+            width: 68px;
+            height: 68px;
+            border-radius: 6px;
+            object-fit: cover;
+            display: block;
+            background: #121417;
+        }
+        .sp-item-tile span {
+            font-size: 0.7rem;
+            color: var(--text-main);
+            text-align: center;
+            line-height: 1.15;
+            font-weight: 600;
+        }
+        .sp-color-bar {
+            background: var(--bg-dark);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 10px 12px;
+        }
+        .sp-color-row {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            flex-wrap: wrap;
+            margin-top: 6px;
+        }
+        .sp-color-swatch {
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            border: 2px solid rgba(255,255,255,0.22);
+            cursor: pointer;
+            transition: transform 0.12s, border-color 0.12s;
+            padding: 0;
+        }
+        .sp-color-swatch:hover { transform: scale(1.14); }
+        .sp-color-swatch.active {
+            border-color: #ffffff;
+            box-shadow: 0 0 0 2px var(--accent);
+            transform: scale(1.12);
+        }
+        .sp-color-picker-input {
+            width: 32px !important;
+            height: 28px !important;
+            padding: 1px !important;
+            border-radius: 6px !important;
+            cursor: pointer;
+            background: var(--bg-card) !important;
+        }
+        @media (max-width: 840px) {
+            .sp-studio-layout { grid-template-columns: 1fr; }
+            .sp-canvas-frame { width: 230px; height: 230px; }
+        }
+
+
+        /* =====================================================
+           V35 : FOND TRANSPARENT (DAMIER) & CRITÈRES PSYCHO
+           ===================================================== */
+        .sp-checkerboard {
+            background-color: #1c2128 !important;
+            background-image:
+                linear-gradient(45deg, #2d333b 25%, transparent 25%),
+                linear-gradient(-45deg, #2d333b 25%, transparent 25%),
+                linear-gradient(45deg, transparent 75%, #2d333b 75%),
+                linear-gradient(-45deg, transparent 75%, #2d333b 75%) !important;
+            background-size: 18px 18px !important;
+            background-position: 0 0, 0 9px, 9px -9px, -9px 0px !important;
+        }
+        .psych-sub-divider {
+            grid-column: 1 / -1;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: var(--accent);
+            border-bottom: 1px dashed var(--border);
+            padding-bottom: 5px;
+            margin: 6px 0 2px 0;
+            font-weight: 700;
+        }
+
+
+        /* =====================================================
+           V36 : ICÔNES BASCULE LANGUE PROMPTS (🇫🇷 FR / 🇬🇧 EN)
+           ===================================================== */
+        .prompt-lang-global {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            padding: 3px 6px;
+            border-radius: 20px;
+        }
+        .prompt-lang-global-label {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            font-weight: 600;
+            padding: 0 4px;
+        }
+        .prompt-actions-group {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            flex-wrap: wrap;
+        }
+        .lang-pill-group {
+            display: inline-flex;
+            align-items: center;
+            background: var(--bg-dark);
+            border: 1px solid var(--border);
+            border-radius: 5px;
+            padding: 1px;
+            gap: 2px;
+        }
+        .btn-lang-icon {
+            display: inline-flex;
+            align-items: center;
+            gap: 3px;
+            background: transparent;
+            color: var(--text-muted);
+            border: none;
+            padding: 3px 6px;
+            border-radius: 4px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            line-height: 1.1;
+        }
+        .btn-lang-icon:hover {
+            color: var(--text-main);
+            background: rgba(255, 255, 255, 0.08);
+        }
+        .btn-lang-icon.active {
+            background: var(--accent);
+            color: #121417;
+        }
+
+
+        /* =====================================================
+           V38 : BIBLIOTHÈQUE D'EXEMPLES D'ARCHÉTYPES (5 PAR RÔLE)
+           ===================================================== */
+        .arch-ex-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 14px;
+        }
+        .arch-ex-tab {
+            background: var(--bg-card);
+            color: var(--text-muted);
+            border: 1px solid var(--border);
+            padding: 6px 11px;
+            border-radius: 18px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .arch-ex-tab:hover {
+            border-color: var(--accent);
+            color: var(--text-main);
+        }
+        .arch-ex-tab.active {
+            background: var(--accent);
+            color: #121417;
+            border-color: var(--accent);
+        }
+        .arch-ex-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 12px;
+            max-height: 60vh;
+            overflow-y: auto;
+            padding-right: 4px;
+        }
+        .arch-ex-card {
+            background: var(--bg-dark);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--accent);
+            border-radius: 8px;
+            padding: 13px 14px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 8px;
+        }
+        .arch-ex-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 8px;
+        }
+        .arch-ex-name {
+            font-size: 0.96rem;
+            font-weight: 700;
+            color: var(--accent);
+        }
+        .arch-ex-work {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            font-style: italic;
+        }
+        .arch-ex-genre-badge {
+            background: var(--bg-card);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 2px 7px;
+            font-size: 0.7rem;
+            white-space: nowrap;
+        }
+        .arch-ex-detail {
+            font-size: 0.82rem;
+            color: var(--text-main);
+            line-height: 1.42;
+        }
+        .arch-ex-detail strong {
+            color: #fde68a;
+        }
+        .arch-ex-scene {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            background: rgba(255,255,255,0.03);
+            border-radius: 5px;
+            padding: 6px 8px;
+            line-height: 1.38;
+        }
+
+
+        /* =====================================================
+           V39 : AVATARS ILLUSTRÉS & SYNCHRO EXEMPLES ARCHÉTYPES
+           ===================================================== */
+        .arch-ex-top-row {
+            display: flex;
+            gap: 11px;
+            align-items: flex-start;
+        }
+        .arch-ex-avatar {
+            width: 72px;
+            height: 72px;
+            border-radius: 10px;
+            border: 2px solid var(--accent);
+            object-fit: cover;
+            flex-shrink: 0;
+            cursor: zoom-in;
+            background: #121417;
+            transition: transform 0.15s ease;
+        }
+        .arch-ex-avatar:hover {
+            transform: scale(1.06);
+        }
+        .arch-ex-actions {
+            display: flex;
+            gap: 5px;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            margin-top: 8px;
+        }
+
+
+        /* =====================================================
+           V40 : OPTIONS HORS LISTE (SAISIE LIBRE) STUDIO PERSO
+           ===================================================== */
+        .cs-label-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 4px;
+        }
+        .cs-label-row label {
+            margin-bottom: 0 !important;
+        }
+        .cs-custom-edit-btn {
+            background: rgba(212, 175, 55, 0.12);
+            color: var(--accent);
+            border: 1px solid rgba(212, 175, 55, 0.4);
+            border-radius: 4px;
+            padding: 1px 6px;
+            font-size: 0.68rem;
+            font-weight: 700;
+            cursor: pointer;
+            line-height: 1.3;
+            transition: all 0.15s ease;
+            white-space: nowrap;
+        }
+        .cs-custom-edit-btn:hover {
+            background: var(--accent);
+            color: #121417;
+        }
+        .cs-custom-inline-box {
+            display: flex;
+            gap: 4px;
+            margin-top: 5px;
+            align-items: center;
+        }
+        .cs-custom-inline-box input {
+            flex: 1;
+            min-width: 0;
+            padding: 5px 8px !important;
+            font-size: 0.8rem !important;
+            border-color: var(--accent) !important;
+            background: #101318 !important;
+        }
+        .cs-custom-inline-box button {
+            padding: 5px 8px;
+            border-radius: 4px;
+            border: 1px solid var(--border);
+            font-size: 0.76rem;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .cs-custom-ok-btn {
+            background: var(--accent);
+            color: #121417;
+            border-color: var(--accent) !important;
+        }
+        .cs-custom-cancel-btn {
+            background: var(--bg-card);
+            color: var(--text-muted);
+        }
+
+    
+        /* =====================================================
+           V43 : MISE À JOUR AFFICHAGE SMARTPHONE (TOUTES OPTIONS V31–V42)
+           ===================================================== */
+        @media (max-width: 950px) {
+            /* 1. En-tête : titre + genre + bascule langue FR/EN sans écrasement */
+            .project-identity {
+                flex-wrap: wrap !important;
+                gap: 6px !important;
+                width: 100%;
+            }
+            header input.title-input {
+                flex: 1 1 100% !important;
+                width: 100% !important;
+                min-width: 0 !important;
+                max-width: none !important;
+                font-size: 1rem !important;
+                padding: 6px 8px !important;
+                background: rgba(255, 255, 255, 0.04);
+                border-color: var(--border);
+            }
+            .genre-selector-badge {
+                flex: 1 1 auto !important;
+                max-width: none !important;
+                padding: 4px 8px !important;
+                justify-content: flex-start;
+            }
+            .genre-selector-badge select {
+                max-width: none !important;
+                width: 100% !important;
+                font-size: 0.84rem !important;
+                padding: 2px 4px !important;
+            }
+            .prompt-lang-global {
+                flex: 0 0 auto;
+                padding: 3px 6px;
+            }
+            .prompt-lang-global-label {
+                display: none;
+            }
+            .btn-lang-icon {
+                min-height: 32px;
+                padding: 4px 8px;
+                font-size: 0.78rem;
+            }
+
+            /* Tiroir d'outils mobile : scrollable pour éviter de dépasser l'écran */
+            .header-actions.mobile-open {
+                max-height: 46dvh;
+                overflow-y: auto;
+                padding-bottom: 6px;
+                -webkit-overflow-scrolling: touch;
+            }
+
+            /* 2. Atelier Personnages : ruban horizontal tactile pour les 5 modes */
+            .char-view-switcher {
+                flex-wrap: nowrap;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+                scrollbar-width: none;
+                padding-bottom: 4px;
+                gap: 6px;
+            }
+            .char-view-switcher::-webkit-scrollbar {
+                display: none;
+            }
+            .char-view-switcher .tab-btn {
+                flex: 0 0 auto;
+                white-space: nowrap;
+                padding: 8px 11px;
+                font-size: 0.8rem;
+            }
+
+            /* 3. En-têtes de prompts (Scènes, Persos, Moodboard, Studio) */
+            .prompt-header {
+                flex-wrap: wrap;
+                gap: 6px;
+            }
+            .prompt-actions-group {
+                width: 100%;
+                justify-content: flex-end;
+            }
+            .btn-copy-icon {
+                min-height: 34px;
+                padding: 5px 10px;
+                font-size: 0.78rem;
+            }
+
+            /* 4. Studio Prompts IA */
+            .prompt-studio-controls {
+                grid-template-columns: 1fr;
+                gap: 8px;
+            }
+
+            /* 5. Studio Personnage (Listes + Options Hors Liste v40) */
+            .char-studio-layout {
+                grid-template-columns: 1fr !important;
+                gap: 12px;
+            }
+            .avatar-live-frame {
+                width: 145px;
+                height: 170px;
+            }
+            .avatar-lib-grid {
+                grid-template-columns: repeat(4, 1fr);
+                max-height: 175px;
+            }
+            .char-studio-grid {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+            .cs-custom-edit-btn {
+                padding: 4px 8px;
+                font-size: 0.74rem;
+                min-height: 28px;
+            }
+            .cs-custom-inline-box {
+                gap: 6px;
+            }
+            .cs-custom-inline-box input {
+                font-size: 16px !important;
+                padding: 8px !important;
+            }
+            .cs-custom-inline-box button {
+                min-height: 38px;
+                padding: 6px 12px;
+                font-size: 0.82rem;
+            }
+
+            /* 6. Créateur SP-Studio (Calques + Couleurs) */
+            .sp-studio-layout {
+                grid-template-columns: 1fr !important;
+                gap: 12px;
+            }
+            .sp-canvas-frame {
+                width: 205px !important;
+                height: 205px !important;
+            }
+            .sp-cat-tabs {
+                flex-wrap: nowrap;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+                scrollbar-width: none;
+                padding-bottom: 4px;
+            }
+            .sp-cat-tabs::-webkit-scrollbar {
+                display: none;
+            }
+            .sp-cat-tab {
+                flex: 0 0 auto;
+                white-space: nowrap;
+                min-height: 38px;
+                padding: 6px 11px;
+                font-size: 0.8rem;
+            }
+            .sp-items-grid {
+                grid-template-columns: repeat(auto-fill, minmax(82px, 1fr));
+                max-height: 220px;
+            }
+            .sp-color-swatch {
+                width: 32px;
+                height: 32px;
+            }
+
+            /* 7. Bibliothèque d'Exemples d'Archétypes (5/rôle) */
+            .arch-ex-tabs {
+                flex-wrap: nowrap;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+                scrollbar-width: none;
+                padding-bottom: 4px;
+            }
+            .arch-ex-tabs::-webkit-scrollbar {
+                display: none;
+            }
+            .arch-ex-tab {
+                flex: 0 0 auto;
+                white-space: nowrap;
+                min-height: 36px;
+            }
+            .arch-ex-grid {
+                grid-template-columns: 1fr;
+                max-height: 54dvh;
+            }
+            .arch-ex-avatar {
+                width: 62px;
+                height: 62px;
+            }
+            .arch-ex-actions {
+                justify-content: stretch;
+            }
+            .arch-ex-actions button {
+                flex: 1 1 auto;
+                justify-content: center;
+            }
+
+            /* 8. Animatique Mobile : image en haut, texte en dessous, plein écran si texte masqué */
+            .animatic-visual-box {
+                padding: 4px;
+                max-height: 38dvh;
+            }
+            .animatic-visual-box img {
+                max-height: 36dvh;
+                object-fit: contain !important;
+            }
+            .animatic-frame.text-hidden .animatic-visual-box {
+                max-height: 70dvh;
+            }
+            .animatic-frame.text-hidden .animatic-visual-box img {
+                max-height: 68dvh;
+            }
+        }
+
+    
+        /* =====================================================
+           V45 : STUDIO DE CADRAGE 3D (THREE.JS)
+           ===================================================== */
+        .shot3d-modal-box {
+            max-width: 1120px !important;
+            max-height: 94vh;
+            overflow-y: auto;
+            border-color: var(--ai-cyan);
+        }
+        .shot3d-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1.55fr) 330px;
+            gap: 16px;
+            align-items: start;
+        }
+        .shot3d-stage-col {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            min-width: 0;
+        }
+        .shot3d-viewport-wrap {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: #07090d;
+            border: 2px solid var(--ai-cyan);
+            border-radius: 8px;
+            overflow: hidden;
+            touch-action: none;
+            user-select: none;
+            cursor: grab;
+        }
+        .shot3d-viewport-wrap:active { cursor: grabbing; }
+        .shot3d-viewport-wrap canvas {
+            width: 100% !important;
+            height: 100% !important;
+            display: block;
+        }
+        .shot3d-viewport-wrap.bw-filter canvas {
+            filter: grayscale(100%) contrast(1.22);
+        }
+        .shot3d-hud-grid {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background-image:
+                linear-gradient(to right, rgba(255,255,255,0.14) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255,255,255,0.14) 1px, transparent 1px);
+            background-size: 33.333% 33.333%;
+        }
+        .shot3d-hud-badge {
+            position: absolute;
+            top: 8px;
+            left: 10px;
+            background: rgba(7, 9, 13, 0.72);
+            color: #67e8f9;
+            border: 1px solid rgba(6, 182, 212, 0.45);
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.74rem;
+            font-weight: 600;
+            pointer-events: none;
+        }
+        .shot3d-hud-help {
+            position: absolute;
+            bottom: 8px;
+            right: 10px;
+            background: rgba(7, 9, 13, 0.68);
+            color: var(--text-muted);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            pointer-events: none;
+        }
+        .shot3d-loading {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: rgba(7, 9, 13, 0.9);
+            color: #67e8f9;
+            font-size: 0.92rem;
+            gap: 8px;
+            z-index: 5;
+        }
+        .shot3d-preset-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .shot3d-controls-col {
+            background: var(--bg-dark);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            max-height: 68vh;
+            overflow-y: auto;
+        }
+        .shot3d-ctrl-group label {
+            display: block;
+            font-size: 0.76rem;
+            color: var(--accent);
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+        .shot3d-ctrl-group select,
+        .shot3d-ctrl-group input[type="range"] {
+            width: 100%;
+            padding: 6px 8px;
+            font-size: 0.82rem;
+        }
+        .shot3d-ctrl-group input[type="range"] {
+            padding: 0;
+            accent-color: var(--ai-cyan);
+        }
+        .shot3d-actor-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            color: var(--text-main);
+            border-radius: 14px;
+            padding: 4px 9px;
+            font-size: 0.76rem;
+            cursor: pointer;
+        }
+        .shot3d-actor-pill.active {
+            border-color: var(--ai-cyan);
+            background: rgba(6, 182, 212, 0.2);
+            color: #a5f3fc;
+            font-weight: 700;
+        }
+        .shot3d-slider-row {
+            display: grid;
+            grid-template-columns: 78px 1fr 38px;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.76rem;
+            color: var(--text-muted);
+            margin-top: 4px;
+        }
+        @media (max-width: 950px) {
+            .shot3d-layout {
+                grid-template-columns: 1fr;
+            }
+            .shot3d-controls-col {
+                max-height: none;
+            }
+            .shot3d-preset-row {
+                flex-wrap: nowrap;
+                overflow-x: auto;
+                scrollbar-width: none;
+                padding-bottom: 4px;
+            }
+            .shot3d-preset-row::-webkit-scrollbar { display: none; }
+            .shot3d-preset-row button {
+                flex: 0 0 auto;
+                white-space: nowrap;
+            }
+        }
+
+    
+        /* =====================================================
+           V48 : STUDIO DIALOGUE ERGONOMIQUE & BARRE RAPIDE
+           ===================================================== */
+        .scene-dlg-toolbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+            flex-wrap: wrap;
+            margin-bottom: 6px;
+        }
+        .scene-dlg-quick-speakers {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            flex-wrap: wrap;
+        }
+        .dlg-quick-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: rgba(212, 175, 55, 0.12);
+            border: 1px solid rgba(212, 175, 55, 0.38);
+            color: #fde68a;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.72rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .dlg-quick-chip:hover {
+            background: var(--accent);
+            color: #121417;
+        }
+        .dlg-stat-pill {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            background: var(--bg-dark);
+            border: 1px solid var(--border);
+            padding: 2px 7px;
+            border-radius: 10px;
+        }
+
+        .dlg-modal-box {
+            max-width: 1120px !important;
+            max-height: 94vh;
+            display: flex;
+            flex-direction: column;
+            border-color: var(--accent);
+            overflow: hidden;
+        }
+        .dlg-studio-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1.55fr) 330px;
+            gap: 16px;
+            min-height: 0;
+            flex: 1;
+            overflow: hidden;
+        }
+        .dlg-main-col {
+            display: flex;
+            flex-direction: column;
+            min-height: 0;
+            gap: 10px;
+        }
+        .dlg-feed {
+            flex: 1;
+            min-height: 220px;
+            max-height: 48vh;
+            overflow-y: auto;
+            background: #0d1015;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .dlg-line-card {
+            background: var(--bg-panel);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--accent);
+            border-radius: 8px;
+            padding: 9px 11px;
+            transition: border-color 0.15s, background 0.15s;
+        }
+        .dlg-line-card.speaking {
+            border-color: var(--ai-cyan);
+            background: rgba(6, 182, 212, 0.12);
+            box-shadow: 0 0 0 1px var(--ai-cyan);
+        }
+        .dlg-line-card.is-stage {
+            border-left-color: var(--text-muted);
+            background: rgba(255,255,255,0.03);
+            font-style: italic;
+        }
+        .dlg-line-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+            flex-wrap: wrap;
+            margin-bottom: 6px;
+        }
+        .dlg-speaker-meta {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .dlg-speaker-select {
+            width: auto !important;
+            padding: 3px 7px !important;
+            font-size: 0.78rem !important;
+            font-weight: 700;
+            color: var(--accent) !important;
+            background: var(--bg-dark) !important;
+        }
+        .dlg-mode-select {
+            width: auto !important;
+            padding: 3px 6px !important;
+            font-size: 0.74rem !important;
+            color: #67e8f9 !important;
+            background: var(--bg-dark) !important;
+        }
+        .dlg-dir-input {
+            width: 155px !important;
+            padding: 3px 7px !important;
+            font-size: 0.75rem !important;
+            font-style: italic;
+            color: var(--text-muted) !important;
+        }
+        .dlg-line-text {
+            width: 100%;
+            min-height: 40px !important;
+            padding: 7px 9px !important;
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 0.94rem !important;
+            background: #101318 !important;
+            color: #f8fafc !important;
+        }
+        .dlg-line-actions {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .dlg-warn-badge {
+            background: rgba(245, 158, 11, 0.18);
+            color: #fbbf24;
+            border: 1px solid rgba(245, 158, 11, 0.45);
+            padding: 2px 6px;
+            border-radius: 10px;
+            font-size: 0.68rem;
+            font-weight: 700;
+        }
+        .dlg-blind-mode .dlg-speaker-select,
+        .dlg-blind-mode .dlg-line-avatar {
+            filter: blur(5px);
+            opacity: 0.28;
+            pointer-events: none;
+            user-select: none;
+        }
+
+        /* Barre de saisie rapide type messagerie */
+        .dlg-composer {
+            background: var(--bg-dark);
+            border: 1.5px solid var(--accent);
+            border-radius: 8px;
+            padding: 10px 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .dlg-speaker-bar {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .dlg-spk-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            color: var(--text-main);
+            padding: 4px 10px;
+            border-radius: 16px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .dlg-spk-pill.active {
+            background: var(--accent);
+            color: #121417;
+            border-color: var(--accent);
+        }
+        .dlg-intent-bar {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            flex-wrap: wrap;
+        }
+        .dlg-intent-chip {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid var(--border);
+            color: var(--text-muted);
+            padding: 2px 7px;
+            border-radius: 10px;
+            font-size: 0.71rem;
+            cursor: pointer;
+        }
+        .dlg-intent-chip:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+        .dlg-composer-input-row {
+            display: flex;
+            gap: 8px;
+            align-items: flex-end;
+        }
+        .dlg-composer-input-row textarea {
+            flex: 1;
+            min-height: 46px !important;
+            max-height: 120px !important;
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 0.95rem !important;
+            padding: 8px 10px !important;
+        }
+
+        /* Colonne droite : Fiche Voix & Sous-texte */
+        .dlg-side-col {
+            background: var(--bg-dark);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            overflow-y: auto;
+            max-height: 68vh;
+        }
+        .dlg-voice-card {
+            background: var(--bg-panel);
+            border: 1px solid var(--border);
+            border-left: 3px solid var(--accent);
+            border-radius: 6px;
+            padding: 10px;
+            font-size: 0.8rem;
+            line-height: 1.42;
+        }
+        .dlg-voice-row {
+            margin-top: 5px;
+            color: var(--text-muted);
+        }
+        .dlg-voice-row strong {
+            color: #fde68a;
+        }
+        .dlg-starter-btn {
+            width: 100%;
+            text-align: left;
+            background: var(--bg-panel);
+            border: 1px solid var(--border);
+            color: var(--text-main);
+            padding: 6px 9px;
+            border-radius: 6px;
+            font-size: 0.77rem;
+            cursor: pointer;
+            line-height: 1.35;
+            transition: border-color 0.15s, background 0.15s;
+        }
+        .dlg-starter-btn:hover {
+            border-color: var(--accent);
+            background: rgba(212, 175, 55, 0.09);
+        }
+        .dlg-share-bar-wrap {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .dlg-share-row {
+            font-size: 0.74rem;
+            color: var(--text-muted);
+        }
+        .dlg-share-track {
+            height: 6px;
+            background: var(--bg-card);
+            border-radius: 3px;
+            overflow: hidden;
+            margin-top: 2px;
+        }
+        .dlg-share-fill {
+            height: 100%;
+            background: var(--accent);
+            border-radius: 3px;
+        }
+
+        @media (max-width: 950px) {
+            .dlg-modal-box {
+                overflow-y: auto;
+            }
+            .dlg-studio-layout {
+                grid-template-columns: 1fr;
+                overflow: visible;
+                flex: none;          /* hauteur naturelle : c'est la modale qui défile (évite la superposition saisie / fiche voix) */
+                min-height: auto;
+            }
+            .dlg-main-col {
+                min-height: auto;
+            }
+            .dlg-feed {
+                max-height: 36dvh;
+                min-height: 120px;
+                flex-shrink: 0;
+            }
+            .dlg-composer {
+                flex-shrink: 0;
+            }
+            .dlg-side-col {
+                max-height: none;
+            }
+            .dlg-composer-input-row {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .dlg-dir-input {
+                width: 100% !important;
+            }
+        }
+
+    
+        .dlg-tts-box {
+            margin-top: 8px;
+            padding-top: 8px;
+            border-top: 1px dashed var(--border);
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .dlg-tts-box select {
+            padding: 4px 6px !important;
+            font-size: 0.74rem !important;
+            background: var(--bg-dark) !important;
+        }
+        .dlg-tts-slider-row {
+            display: grid;
+            grid-template-columns: 54px 1fr 34px;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.72rem;
+            color: var(--text-muted);
+        }
+        .dlg-tts-slider-row input[type="range"] {
+            width: 100%;
+            padding: 0;
+            accent-color: var(--ai-cyan);
+        }
+
+
+        /* =====================================================
+           V59 : GESTION DE LA MUSIQUE PAR SCÈNE & ANIMATIQUE
+           ===================================================== */
+        .scene-music-box {
+            background: #10131a;
+            border: 1px solid var(--border);
+            border-left: 3px solid #a855f7;
+            border-radius: 6px;
+            padding: 8px 10px;
+            margin-bottom: 10px;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+        .scene-music-box.playing {
+            border-color: #a855f7;
+            box-shadow: 0 0 0 1px rgba(168, 85, 247, 0.45), 0 0 14px rgba(168, 85, 247, 0.16);
+        }
+        .scene-music-row {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .scene-music-row select {
+            width: auto !important;
+            max-width: 215px;
+            padding: 5px 8px !important;
+            font-size: 0.78rem !important;
+            background: var(--bg-dark) !important;
+            color: #e9d5ff !important;
+        }
+        .scene-music-row input[type="text"] {
+            flex: 1;
+            min-width: 140px;
+            padding: 5px 8px !important;
+            font-size: 0.8rem !important;
+        }
+        .scene-music-controls {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 7px;
+            padding-top: 7px;
+            border-top: 1px dashed rgba(255,255,255,0.08);
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+        .scene-music-vol {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .scene-music-vol input[type="range"] {
+            width: 82px;
+            padding: 0;
+            accent-color: #a855f7;
+        }
+        .scene-music-prompt-row {
+            margin-top: 7px;
+            display: flex;
+            gap: 6px;
+            align-items: flex-start;
+        }
+        .scene-music-prompt-row textarea {
+            min-height: 40px !important;
+            font-size: 0.78rem !important;
+            font-family: 'Consolas', 'Courier New', monospace;
+            padding: 5px 8px !important;
+            color: #e9d5ff !important;
+            background: #14171f !important;
+        }
+        .animatic-music-line {
+            margin-top: 6px;
+            font-size: 0.84rem;
+            color: #d8b4fe;
+        }
+        .animatic-dlg-item {
+            padding: 5px 8px;
+            border-radius: 6px;
+            border-left: 2px solid transparent;
+            margin-bottom: 5px;
+            transition: background 0.2s ease, border-color 0.2s ease;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+        .animatic-dlg-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--accent);
+            background: var(--bg-dark);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+        .animatic-dlg-body {
+            flex: 1;
+            min-width: 0;
+        }
+        /* V61.6 : Avatars 40x40 dans la fenêtre Script Pur */
+        #scriptPurContent {
+            white-space: normal;
+        }
+        .script-pur-header {
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 10px;
+            margin-bottom: 16px;
+        }
+        .script-pur-step {
+            color: var(--accent);
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            font-size: 0.88rem;
+            margin: 18px 0 10px 0;
+            padding-bottom: 4px;
+            border-bottom: 1px dashed var(--border);
+            font-family: 'Segoe UI', system-ui, sans-serif;
+        }
+        .script-pur-scene {
+            margin-bottom: 16px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .script-pur-heading {
+            font-weight: 700;
+            color: #f8fafc;
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            font-size: 0.92rem;
+            margin-bottom: 6px;
+        }
+        .script-pur-synopsis {
+            color: #cbd5e1;
+            margin-bottom: 10px;
+            white-space: pre-wrap;
+        }
+        .script-pur-dlg-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-top: 8px;
+        }
+        .script-pur-dlg-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 6px 10px;
+            background: rgba(255, 255, 255, 0.03);
+            border-left: 3px solid var(--accent);
+            border-radius: 6px;
+        }
+        .script-pur-dlg-item.is-stage {
+            border-left-color: var(--text-muted);
+            color: var(--text-muted);
+            font-style: italic;
+        }
+        .script-pur-dlg-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--accent);
+            background: var(--bg-dark);
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+        .dlg-avatar-initial {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1.05rem;
+            color: var(--accent);
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            font-style: normal;
+        }
+        .script-pur-dlg-body {
+            flex: 1;
+            min-width: 0;
+            color: #fde68a;
+        }
+        .script-pur-dlg-speaker {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            font-weight: 700;
+            color: var(--accent);
+            font-style: normal;
+        }
+        .animatic-dlg-item.speaking {
+            background: rgba(6, 182, 212, 0.16);
+            border-left-color: var(--ai-cyan);
+            color: #ffffff;
+        }
+        .animatic-dlg-item.is-stage {
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+        .music-lib-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            max-height: 340px;
+            overflow-y: auto;
+            margin-top: 12px;
+        }
+        .music-lib-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            background: var(--bg-dark);
+            border: 1px solid var(--border);
+            border-left: 3px solid #a855f7;
+            border-radius: 6px;
+            padding: 8px 10px;
+        }
+        @media (max-width: 950px) {
+            .scene-music-row select,
+            .scene-music-row input[type="text"] {
+                width: 100% !important;
+                max-width: none !important;
+            }
+        }
+
+        /* =====================================================
+           V61 : PONT IA DÉPORTÉES (NANO BANANA, GOOGLE VIDS, ELEVENLABS)
+           ===================================================== */
+        .ia-bridge-panel {
+            margin-top: 12px;
+            padding: 10px 12px;
+            background: linear-gradient(135deg, rgba(6, 182, 212, 0.07), rgba(139, 92, 246, 0.07));
+            border: 1px solid rgba(139, 92, 246, 0.32);
+            border-radius: 7px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .ia-bridge-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            font-size: 0.78rem;
+            color: var(--text-muted);
+        }
+        .ia-bridge-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 8px;
+        }
+        .ia-bridge-card {
+            background: rgba(15, 18, 24, 0.85);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 8px 9px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .ia-bridge-card.banana { border-top: 2px solid #facc15; }
+        .ia-bridge-card.vids { border-top: 2px solid #38bdf8; }
+        .ia-bridge-card.eleven { border-top: 2px solid #a855f7; }
+        .ia-bridge-title {
+            font-size: 0.76rem;
+            font-weight: 700;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 4px;
+        }
+        .ia-bridge-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+        }
+        .ia-media-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 0.72rem;
+            padding: 3px 7px;
+            border-radius: 12px;
+            background: rgba(16, 185, 129, 0.14);
+            border: 1px solid rgba(16, 185, 129, 0.45);
+            color: #6ee7b7;
+        }
+        .animatic-visual-box video {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+            border-radius: 4px;
+            background: #000;
+        }
+        .prod-pack-tabs {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            margin-bottom: 10px;
+        }
+        @media (max-width: 950px) {
+            .ia-bridge-grid {
+                grid-template-columns: 1fr;
+            }
+        }

@@ -1,0 +1,12 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Permissions par défaut pour HappyScenar Desktop (fenêtre principale, boîtes de dialogue fichiers, lecture/écriture, ouverture liens externes)",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "dialog:default",
+    "fs:default",
+    "shell:allow-open"
+  ]
+}

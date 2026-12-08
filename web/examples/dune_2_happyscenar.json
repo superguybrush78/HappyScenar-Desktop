@@ -1,0 +1,1100 @@
+{
+  "title": "DUNE : DEUXIÈME PARTIE",
+  "genre": "sf",
+  "logline": "Recueilli par les Fremen dans le désert profond d'Arrakis, Paul Atréides doit choisir entre l'amour de Chani et l'accomplissement d'une prophétie messianique qui lui permettra de venger sa Maison au prix d'une guerre sainte galactique.",
+  "theme": "Le danger des héros charismatiques : quand la vengeance personnelle rencontre la fabrication religieuse du pouvoir, l'homme disparaît derrière le mythe.",
+  "aiStyle": "Denis Villeneuve cinema still, Greig Fraser IMAX 65mm cinematography, colossal brutalist desert architecture, warm ochre sandstorm vs stark monochrome black sun contrast, anamorphic lens, atmospheric dust haze, photorealistic 8k --ar 16:9",
+  "currentStepId": 1,
+  "selectedCharId": 201,
+  "selectedLocId": 301,
+  "selectedItemId": 401,
+  "selectedFactId": 501,
+  "stepAnswers": {
+    "1": {
+      "0": "Après la chute de la Maison Atréides, Paul et Dame Jessica marchent en fugitifs avec la tribu de Stilgar à travers le désert nord d'Arrakis, traqués par les patrouilles Harkonnen.",
+      "1": "Paul veut prouver qu'il n'est qu'un guerrier parmi les Fremen, sans prétendre au titre de Lisan al-Gaib, tout en cachant ses cauchemars prémonitoires de guerre sainte.",
+      "2": "L'équilibre est déjà précaire : les fondamentalistes du Sud croient reconnaître le Messie, tandis que Chani et la jeunesse du Nord se méfient de toute prophétie importée."
+    },
+    "2": {
+      "0": "L'embuscade d'une patrouille Harkonnen au coucher du soleil, suivie de l'arrivée au Sietch Tabr où Jessica est contrainte de boire l'Eau de Vie pour devenir Révérende Mère.",
+      "1": "Paul accepte de s'initier aux voies du désert pour combattre le Baron et venger son père Leto."
+    },
+    "3": {
+      "0": "Paul refuse catégoriquement de descendre vers le Sud où des millions de fanatiques l'attendent : il sait par ses visions que ce chemin déclenchera un jihad incontrôlable.",
+      "1": "Il redoute de perdre son humanité et l'amour sincère de Chani s'il revêt le manteau du prophète."
+    },
+    "4": {
+      "0": "Stilgar lui enseigne la survie, l'humilité et la discipline Fremen, tandis que Chani lui apprend la marche des sables, l'usage des crochets à ver et l'attachement sincère à Arrakis.",
+      "1": "Double mentorat contradictoire : Stilgar voit le Messie dans chaque geste de Paul, alors que Chani aime l'homme simple."
+    },
+    "5": {
+      "0": "La première chevauchée de Shai-Hulud (le grand ver des sables), épreuve initiatique ultime devant toute la tribu.",
+      "1": "En domptant un ver géant, Paul cesse d'être un étranger et reçoit son nom Fremen : Muad'Dib."
+    },
+    "6": {
+      "0": "Guérilla victorieuse contre les moissonneuses d'épice Harkonnen, retrouvailles inattendues avec Gurney Halleck, et montée en puissance du rival psychopathe Feyd-Rautha sur Giedi Prime.",
+      "1": "La menace change d'échelle : le Baron remplace Rabban par Feyd-Rautha, un dueliste impitoyable préparé par les Bene Gesserit."
+    },
+    "7": {
+      "0": "L'artillerie de Feyd-Rautha rase le Sietch Tabr, forçant les survivants à fuir vers le Sud interdit ; Gurney révèle à Paul l'emplacement des ogives atomiques de la Maison Atréides.",
+      "1": "Paul comprend qu'il n'a plus le choix : sans la prescience absolue, tous ceux qu'il aime mourront."
+    },
+    "8": {
+      "0": "Seul dans le sanctuaire du Sud, Paul boit l'Eau de Vie mortelle (la bile bleue d'un ver noyé) et plonge dans un coma clinique qui déverrouille le passé et l'avenir.",
+      "1": "Il découvre son véritable héritage génétique (petit-fils du Baron Harkonnen) et voit l'unique chemin étroit menant à la victoire."
+    },
+    "9": {
+      "0": "Réveillé par les larmes de Chani, Paul devient pleinement le Kwisatz Haderach ; devant le conseil des chefs du Sud, il révèle les secrets de chaque tribu et s'impose comme Lisan al-Gaib.",
+      "1": "Le prix est immédiat : Chani comprend qu'elle vient de perdre l'homme qu'elle aimait au profit du Messie."
+    },
+    "10": {
+      "0": "Paul envoie son défi directement à l'Empereur Shaddam IV, qui atterrit sur Arrakis avec les Sardaukar ; les Fremen lancent l'assaut sur Arrakeen en pulvérisant le Mur du Bouclier à l'arme atomique.",
+      "1": "Des dizaines de vers des sables chargent dans la tempête de Coriolis pour briser la flotte impériale."
+    },
+    "11": {
+      "0": "Dans la salle du trône impérial, Paul tue le Baron Harkonnen puis affronte Feyd-Rautha dans un duel au Krys sans bouclier pour décider du sort de l'Imperium.",
+      "1": "Blessé, Paul retourne la propre lame de Feyd-Rautha contre lui et fait plier l'Empereur."
+    },
+    "12": {
+      "0": "Paul exige la main de la Princesse Irulan pour légitimer son trône impérial, brisant le cœur de Chani qui repart seule dans le désert.",
+      "1": "Les Grandes Maisons en orbite refusent sa légitimité : Paul ordonne aux Fremen de les mener au paradis — la Guerre Sainte commence."
+    }
+  },
+  "freeDraft": "Sous le soleil couchant d'Arrakis, le sable glisse en silence le long des dunes du Désert Profond. Paul ajuste le masque de son distille et observe Chani accroupie derrière la crête rocheuse. Plus bas, une patrouille Harkonnen balaie la vallée de ses projecteurs.\n\nStilgar fait un signe bref de la main : deux doigts vers la gorge, puis vers le ciel. Sans un mot, les Fremen s'enfoncent dans le sable comme des ombres. Paul serre son Krys dans sa paume moite. Il n'est plus le duc d'une maison déchue ; il apprend la patience impitoyable du désert.\n\nAu loin, près du Sietch Tabr, Dame Jessica murmure les litanies Bene Gesserit. Elle sait que la fiole d'Eau de Vie attend dans les cavernes du Sud, et que chaque victoire de Paul rapproche la prophétie du Lisan al-Gaib.\n\nSoudain, le rythme sourd du marteur résonne dans la roche. La dune entière se met à respirer. Un grondement souterrain déchire l'air sec : Shai-Hulud arrive. Paul plante ses Crochets à Ver dans le sable, respire une dernière fois, et court droit vers le géant.",
+  "freeDraftExtracts": [
+    {
+      "id": 801,
+      "type": "char",
+      "label": "Paul Atréides",
+      "targetId": 201
+    },
+    {
+      "id": 802,
+      "type": "char",
+      "label": "Chani",
+      "targetId": 202
+    },
+    {
+      "id": 803,
+      "type": "loc",
+      "label": "Sietch Tabr",
+      "targetId": 301
+    },
+    {
+      "id": 804,
+      "type": "item",
+      "label": "Krys",
+      "targetId": 401
+    }
+  ],
+  "characters": [
+    {
+      "id": 201,
+      "name": "Paul Atréides (Muad'Dib)",
+      "archetype": "Héros",
+      "avatarSource": "custom_sp",
+      "appearance": "Jeune homme de 20 ans à la silhouette fine, nerveuse et athlétique, forgée par la survie en désert. Visage anguleux aux pommettes saillantes, teint légèrement hâlé par le soleil d'Arrakis, cheveux brun foncé bouclés et poussiéreux. Ses yeux, verts-gris au départ, virent progressivement au bleu sur bleu électrique (yeux d'Ibad) à mesure que l'Épice sature son organisme. Porte un distille Fremen noir-anthracite usé, raccommodé au fil de métal, recouvert d'une cape ocre élimée et d'un foulard filtrant. Gestuelle économique et précise issue de l'entraînement Bene Gesserit et de l'escrime de Gurney Halleck : chaque pas dans le sable est calculé, mais son regard trahit une tension permanente. Voix calme, posée au début, qui devient grave, tranchante et impérieuse lorsqu'il emploie la Voix.",
+      "wound": "L'extermination brutale de la Maison Atréides et l'assassinat de son père le Duc Leto dans une trahison orchestrée par l'Empereur lui-même — doublée de la découverte atroce qu'il porte le sang du Baron Harkonnen.",
+      "lie": "Je peux venger mon père, protéger ceux que j'aime et libérer Arrakis tout en restant un simple homme, sans jamais céder au fanatisme ni déclencher la guerre sainte.",
+      "want": "Détruire les Harkonnen, faire payer l'Empereur Shaddam IV, libérer le peuple Fremen et vivre librement aux côtés de Chani dans le Nord.",
+      "need": "Accepter l'amère vérité de sa condition : on ne peut pas chevaucher un mythe messianique sans être dévoré par lui — le pouvoir absolu exige le sacrifice de son humanité.",
+      "fear": "Devenir le tyran prophétique de ses cauchemars, responsable de milliards de morts dans un jihad galactique en son nom, et voir l'amour de Chani se changer en horreur.",
+      "defenseMechanism": "Maîtrise glaciale Bene Gesserit (litanie contre la peur), compartimentation émotionnelle et contrôle intellectuel permanent qui l'isolent peu à peu de ses proches.",
+      "moralCode": "Loyauté absolue envers la mémoire de son père et ses compagnons d'armes — jusqu'au basculement où la survie stratégique écrase toute morale individuelle.",
+      "secret": "Il voit dès le début que descendre dans le Sud déclenchera une guerre sainte meurtrière, et il découvre après l'Eau de Vie que le Baron Harkonnen est son propre grand-père.",
+      "attachmentStyle": "Fusionnel et sincère avec Chani (son seul ancrage humain), de plus en plus méfiant et distant envers sa mère Jessica dont il devine les manipulations.",
+      "psychProfile": "Héros tragique pris en étau entre son empathie humaine, son conditionnement génétique Bene Gesserit et l'horreur d'une prescience qui le prive du libre arbitre. Plus il devient omniscient, plus il devient seul.",
+      "arcStart": "Fugitif vulnérable et humble qui rejette le titre de Lisan al-Gaib, apprend les gestes les plus simples du désert auprès de Chani et doute de sa propre légitimité.",
+      "arcEnd": "Empereur-Prophète implacable : froid stratège capable d'épouser Irulan par pur calcul politique, de briser le cœur de Chani et d'envoyer des millions de fanatiques conquérir la galaxie.",
+      "q_arch_1": "Élevé dans la douceur océanique de Caladan comme héritier chevaleresque, il doit désapprendre tous ses réflexes aristocratiques pour survivre dans l'économie implacable de l'eau sur Arrakis.",
+      "q_arch_2": "Pour sauver les siens de l'extermination, il renonce à son innocence, à sa liberté intérieure et à l'amour de Chani, acceptant de devenir le monstre messianique qu'il jurait de ne jamais être.",
+      "imagePrompt": "Cinematic medium close-up of Paul Atreides, lean 20yo desert warrior with windswept dusty dark curly hair, angular face, luminous blue-on-blue Ibad eyes, weathered black Fremen stillsuit with frayed ochre desert cloak and nose tube, golden twilight dust on Arrakis, Denis Villeneuve 65mm IMAX cinematography --ar 16:9",
+      "videoPrompt": "Slow push-in on Paul Atreides standing motionless on a sharp sand dune ridge, golden spice dust swirling across his stillsuit cloak and face, wind catching his hair, solemn intense gaze, IMAX 65mm",
+      "spStudioConfig": {
+        "body": "slim",
+        "skinColor": "#f6cfa6",
+        "hair": "wavy",
+        "hairColor": "#3b2416",
+        "eyes": "determined",
+        "eyeColor": "#06b6d4",
+        "eyebrows": "natural",
+        "mouth": "neutral",
+        "facial": "none",
+        "glasses": "none",
+        "hat": "none",
+        "hatColor": "#1e293b",
+        "outfit": "scifi",
+        "outfitColor": "#1e293b",
+        "outfitAccent": "#d97706",
+        "neck": "scarf",
+        "prop": "sword",
+        "aura": "embers",
+        "bg": "desert",
+        "bgColor": "#b45309"
+      },
+      "image": ""
+    },
+    {
+      "id": 202,
+      "name": "Chani",
+      "archetype": "Allié",
+      "avatarSource": "custom_sp",
+      "appearance": "Jeune guerrière Fremen d'une vingtaine d'années à la silhouette souple, sèche et féline. Teint mat doré par le désert, taches de rousseur discrètes sous les yeux, cheveux bouclés bruns noués sous un foulard ocre-sable. Yeux bleu profond d'Ibad au regard franc, perçant et impossible à tromper. Porte un distille parfaitement ajusté, coudières renforcées, foulard anti-tempête et une lame Krys glissée dans un fourreau tactique à la hanche. Démarche silencieuse et féline, épaules prêtes au combat, sourire rare mais lumineux lorsqu'elle est seule avec Paul. Voix directe, légèrement rauque, dépourvue de toute obséquiosité.",
+      "wound": "Avoir grandi sous l'occupation meurtrière des Harkonnen tout en voyant une partie de son propre peuple s'aliéner dans des prophéties coloniales importées par les Bene Gesserit.",
+      "lie": "Si j'aime Paul pour l'homme simple qu'il est et que je lui montre la vraie beauté d'Arrakis, il ne succombera jamais à l'ivresse de la prophétie.",
+      "want": "Libérer Arrakis grâce à la force des Fremen eux-mêmes, sans sauveur venu d'ailleurs, et bâtir une vie libre avec Paul.",
+      "need": "Rester fidèle à sa propre vérité et refuser de s'agenouiller, même lorsque l'homme qu'elle aime devient le symbole de tout ce qu'elle combat.",
+      "fear": "Voir son peuple troquer la tyrannie des Harkonnen contre une nouvelle servitude religieuse, et perdre l'homme qu'elle aime derrière le masque d'un dieu.",
+      "defenseMechanism": "Ironie mordante, franc-parler brutal et indépendance farouche qui masquent une tendresse profonde et une vulnérabilité qu'elle n'accorde qu'à Paul.",
+      "moralCode": "Égalitarisme Fremen absolu : aucun être humain ne mérite d'être adoré, et la liberté ne se mendie pas à un étranger.",
+      "secret": "Elle craint secrètement depuis la chevauchée de Shai-Hulud que Paul ne lui échappe déjà, mais choisit malgré tout de lui sauver la vie dans le Sud.",
+      "attachmentStyle": "Loyale, entière et exigeante : aime sans réserve sur un pied d'égalité, mais coupe net dès que la trahison morale franchit la ligne rouge.",
+      "psychProfile": "Conscience morale et cœur battant du récit. Lucide là où tous les autres s'aveuglent, elle incarne la dignité politique d'Arrakis et mesure mieux que personne le prix humain du triomphe de Paul.",
+      "arcStart": "Combattante aguerrie du Nord, d'abord méfiante envers l'étranger Paul, qui s'ouvre à l'amour en voyant son humilité sincère et son désir d'apprendre.",
+      "arcEnd": "Héroïne tragique au cœur brisé mais à l'intégrité intacte : elle refuse d'assister au sacre de l'Empereur Muad'Dib, quitte la salle du trône et repart seule dans le désert en appelant un ver.",
+      "q_arch_1": "Contrepoids humain et politique indispensable à Paul : tant qu'elle est dans le cadre, le spectateur garde la mesure de ce que Paul est en train de sacrifier.",
+      "q_arch_2": "Sa fidélité à ses convictions lui coûte son amour au moment exact où la guerre contre les Harkonnen est remportée.",
+      "imagePrompt": "Intimate cinema close-up of Chani, fierce young Fremen warrior woman with sun-kissed skin, curly dark hair wrapped in weathered sand scarf, intense deep Ibad blue eyes, fitted dark desert stillsuit, warm sunset glow over Arrakis dunes, shallow depth of field, 65mm film --ar 16:9",
+      "videoPrompt": "Smooth tracking shot following Chani gliding silently along a sunlit dune crest at dusk, fierce expression turning into quiet resolve as spice dust rises behind her",
+      "spStudioConfig": {
+        "body": "slim",
+        "skinColor": "#b57849",
+        "hair": "curly",
+        "hairColor": "#3b2416",
+        "eyes": "determined",
+        "eyeColor": "#0369a1",
+        "eyebrows": "natural",
+        "mouth": "neutral",
+        "facial": "freckles",
+        "glasses": "none",
+        "hat": "headband",
+        "hatColor": "#78350f",
+        "outfit": "scifi",
+        "outfitColor": "#0f172a",
+        "outfitAccent": "#f59e0b",
+        "neck": "bandana",
+        "prop": "sword",
+        "aura": "none",
+        "bg": "sunset",
+        "bgColor": "#b45309"
+      },
+      "image": ""
+    },
+    {
+      "id": 203,
+      "name": "Dame Jessica",
+      "archetype": "Métamorphe",
+      "avatarSource": "custom_sp",
+      "appearance": "Femme d'une quarantaine d'années au port royal et hiératique, dont la grâce aristocratique se transforme en présence quasi surnaturelle après son accession au rang de Révérende Mère. Enceinte durant tout le récit, elle porte de longues robes noires et sable brodées de motifs géométriques dorés, un voile lourd encadrant un visage pâle désormais orné de fines calligraphies rituelles Fremen tracées sur les joues et le menton. Regard pénétrant, calme et glaçant, presque sans clignement. Gestes lents, cérémonieusement mesurés ; elle parle souvent à voix basse à son enfant à naître (Alia), créant un malaise palpable autour d'elle.",
+      "wound": "La perte de l'unique homme qu'elle ait jamais aimé (le Duc Leto) et la terreur viscérale de voir sa lignée exterminée par l'ordre Bene Gesserit et l'Empereur.",
+      "lie": "Tous les moyens — y compris la manipulation religieuse de millions d'innocents — sont légitimes tant que Paul survit et triomphe.",
+      "want": "Garantir la survie de Paul et d'Alia en transformant la prophétie de la Missionaria Protectiva en arme politique imparable.",
+      "need": "Réaliser que sa peur maternelle, amplifiée par les millions de mémoires ancestrales de l'Eau de Vie, est en train de fabriquer un fanatisme qui dépassera même son contrôle.",
+      "fear": "Voir son fils abattu dans le désert comme un fugitif anonyme, rendant vains tous ses sacrifices et sa rébellion contre l'Ordre Bene Gesserit.",
+      "defenseMechanism": "Rationalisation impitoyable, maîtrise absolue des émotions et usage stratégique de la foi des autres comme échiquier politique.",
+      "moralCode": "Pragmatisme dynastique pur : la survie des Atréides passe avant l'honneur, la vérité ou le bonheur sentimental de son fils.",
+      "secret": "Elle sait que la prophétie du Lisan al-Gaib est une fabrication politique de son propre ordre, et elle porte en elle le sang caché du Baron Harkonnen.",
+      "attachmentStyle": "Protectrice jusqu'à l'étouffement : son amour maternel se mue en ferveur messianique qui sacrifie le bonheur de Paul à sa destinée.",
+      "psychProfile": "Figure shakespearienne façon Lady Macbeth. Après avoir bu l'Eau de Vie, elle n'est plus tout à fait seule dans son esprit : des millénaires de Révérendes Mères parlent à travers elle, durcissant son cœur.",
+      "arcStart": "Mère vulnérable en fuite qui boit l'Eau de Vie sous la contrainte pour sauver sa vie et celle de Paul au Sietch Tabr.",
+      "arcEnd": "Prêtresse-stratège glaciale qui a converti le Sud entier au culte de son fils et salue sans trembler le début de la Guerre Sainte.",
+      "q_arch_1": "Véritable archétype Métamorphe : alliée maternelle indispensable dont les méthodes manipulatrices finissent par en faire un danger moral pour le héros.",
+      "q_arch_2": "En éveillant prématurément sa fille à naître Alia dans l'Eau de Vie, elle brise un tabou absolu des Bene Gesserit (l'Abomination).",
+      "imagePrompt": "Atmospheric portrait of Lady Jessica as Fremen Reverend Mother, regal woman in black and gold embroidered robes and heavy desert veil, sacred golden script tattoos across pale cheeks, intense eerie blue-tinted gaze inside candlelit stone cavern, 65mm film --ar 16:9",
+      "videoPrompt": "Slow haunting dolly-in on Lady Jessica standing in flickering torchlight inside Sietch Tabr, whispering softly to her unborn child while shadows move across her tattooed face",
+      "spStudioConfig": {
+        "body": "standard",
+        "skinColor": "#fde2c8",
+        "hair": "long",
+        "hairColor": "#7c4a26",
+        "eyes": "serious",
+        "eyeColor": "#06b6d4",
+        "eyebrows": "raised",
+        "mouth": "neutral",
+        "facial": "tattoo",
+        "glasses": "none",
+        "hat": "hood",
+        "hatColor": "#0f172a",
+        "outfit": "mage",
+        "outfitColor": "#0f172a",
+        "outfitAccent": "#fbbf24",
+        "neck": "pendant",
+        "prop": "potion",
+        "aura": "magic",
+        "bg": "castle",
+        "bgColor": "#1e293b"
+      },
+      "image": ""
+    },
+    {
+      "id": 204,
+      "name": "Stilgar",
+      "archetype": "Mentor",
+      "avatarSource": "custom_sp",
+      "appearance": "Chef Fremen d'une cinquantaine d'années, carré d'épaules, au visage profondément buriné par le vent et le soleil, barbe épaisse poivre et sel soigneusement taillée. Yeux d'Ibad bleu vif rayonnant d'une ferveur tantôt paternelle tantôt exaltée. Porte un distille robuste aux raccords patinés, une écharpe tribale sombre et un Krys porté ostensiblement. Attitude chaleureuse, ancrée dans la terre, ponctuée d'humour sec dans l'Acte I, qui cède progressivement place à une posture quasi liturgique, genou à terre et regard levé vers le ciel. Voix grave, rocailleuse et profondément habitée.",
+      "wound": "Des générations d'humiliation, de massacres Harkonnen et d'attente désespérée du « Paradis Vert » promis aux Fremen.",
+      "lie": "Tout ce que fait Paul confirme qu'il est l'Élu — même son refus modeste d'être le Messie prouve qu'il est le vrai Messie.",
+      "want": "Offrir enfin à son peuple la liberté, la dignité et la transformation d'Arrakis en planète fertile.",
+      "need": "Rester un chef libre et lucide plutôt que d'abdiquer son jugement critique devant une idole.",
+      "fear": "Mourir dans le sable sans avoir vu son peuple libéré et découvrir que les prophéties de ses ancêtres étaient vaines.",
+      "defenseMechanism": "Biais de confirmation mystique : il transforme chaque exploit pragmatique ou erreur de Paul en miracle écrit d'avance.",
+      "moralCode": "Code d'honneur strict du Sietch (la parole donnée, le partage de l'eau, le respect du combat loyal), progressivement supplanté par la dévotion absolue à Muad'Dib.",
+      "secret": "Il est prêt à se laisser tuer volontairement en duel par Paul lors du conseil du Sud si cela permet à Muad'Dib d'unifier les tribus.",
+      "attachmentStyle": "Paternel et protecteur au début (figure de père de substitution après la mort de Leto), puis dévotionnel et inconditionnel.",
+      "psychProfile": "Tragédie douce-amère de la foi sincère. Homme foncièrement bon, courageux et loyal, dont la tendresse et le besoin d'espérer font paradoxalement le meilleur recruteur du fanatisme.",
+      "arcStart": "Naib respecté, pragmatique et plein d'humour qui adopte Paul comme un fils et lui apprend les règles vitales du désert.",
+      "arcEnd": "Premier apôtre fanatisé de Muad'Dib qui mène les légions Fremen vers les vaisseaux impériaux pour exporter la Guerre Sainte.",
+      "q_arch_1": "Mentor paradoxal : il enseigne à Paul comment survivre sur Arrakis, tout en lui tendant involontairement le piège messianique.",
+      "q_arch_2": "Sa bascule d'ami égal à disciple agenouillé illustre concrètement le coût psychologique de l'ascension de Paul.",
+      "imagePrompt": "Cinematic portrait of Stilgar, rugged 50yo Fremen leader with thick salt-and-pepper beard, weathered sun-lined face, luminous glowing Ibad blue eyes, worn dark stillsuit and tribal hood inside warm sandstone cavern, golden rim lighting, 65mm --ar 16:9",
+      "videoPrompt": "Medium close-up of Stilgar gazing across the desert horizon in solemn awe, wind tugging at his scarf as tears catch the golden light",
+      "spStudioConfig": {
+        "body": "broad",
+        "skinColor": "#d49d6e",
+        "hair": "short",
+        "hairColor": "#94a3b8",
+        "eyes": "serious",
+        "eyeColor": "#06b6d4",
+        "eyebrows": "thick",
+        "mouth": "neutral",
+        "facial": "fullbeard",
+        "glasses": "none",
+        "hat": "hood",
+        "hatColor": "#78350f",
+        "outfit": "scifi",
+        "outfitColor": "#1e293b",
+        "outfitAccent": "#d97706",
+        "neck": "scarf",
+        "prop": "sword",
+        "aura": "none",
+        "bg": "desert",
+        "bgColor": "#78350f"
+      },
+      "image": ""
+    },
+    {
+      "id": 205,
+      "name": "Feyd-Rautha Harkonnen",
+      "archetype": "Ombre",
+      "avatarSource": "custom_sp",
+      "appearance": "Jeune homme de 22 à 25 ans à la beauté glaciale et inquiétante : crâne entièrement rasé, peau d'une pâleur cadavérique sans sourcils, traits ciselés, sourire carnassier aux dents sombres. Corpulence sèche et hyper-athlétique de prédateur entraîné depuis l'enfance. Porte sur Giedi Prime une armure noire organique moulée sur ses muscles, puis sur Arrakis une tunique de combat sombre asymétrique, armé de deux dagues courbes noires équilibrées avec une précision chirurgicale. Démarche féline, tête légèrement inclinée pour jauger sa proie, plaisir manifeste face à la douleur. Voix sifflante, calme et étrangement polie.",
+      "wound": "Façonné dans la violence sadique de Giedi Prime, où l'affection n'existe pas et où seul le meurtre garantit la faveur du Baron et la survie.",
+      "lie": "La pitié est une maladie des faibles ; seule la douleur et la domination absolue révèlent la valeur d'un être.",
+      "want": "Supplanter son frère Rabban, hériter de la Maison Harkonnen, écraser Arrakis et ravir le Trône du Lion d'Or.",
+      "need": "Aucun chemin de rédemption : il incarne le miroir exact de ce que serait Paul Atréides élevé sans amour ni retenue.",
+      "fear": "Être méprisé comme faible ou manipulable (seule faille exploitée brièvement par Lady Margot Fenring lors du test de la boîte à douleur).",
+      "defenseMechanism": "Cruauté théâtrale, fascination esthétique pour la mort et sang-froid sociopathe même au seuil de la blessure.",
+      "moralCode": "Loi du prédateur pur, teintée d'un étrange respect chevaleresque perverti envers les adversaires dignes de sa lame.",
+      "secret": "Il est l'autre lignée génétique préparée par les Bene Gesserit comme candidat alternatif au Kwisatz Haderach — le cousin génétique sombre de Paul.",
+      "attachmentStyle": "Prédateur détaché : n'éprouve ni loyauté filiale ni tendresse, uniquement de la rivalité, de l'appétit de puissance et une curiosité froide pour ses égaux.",
+      "psychProfile": "Psychopathe lucide, brillant et discipliné — infiniment plus dangereux que le brutal Rabban. Là où Paul lutte contre la violence en lui, Feyd-Rautha la célèbre comme un art.",
+      "arcStart": "Gladiateur star acclamé dans l'arène monochrome de Giedi Prime, prouvant sa supériorité létale face à un officier Atréides non drogué.",
+      "arcEnd": "Champion impérial abattu par Paul dans un duel au Krys d'une intensité chirurgicale, mourant dans un dernier souffle d'admiration glacée (« Bien joué, Atreides »).",
+      "q_arch_1": "Antagoniste miroir parfait : même âge que Paul, même programme génétique Bene Gesserit, mais forgé par la haine plutôt que par l'amour.",
+      "q_arch_2": "Sa présence élève immédiatement l'enjeu physique et psychologique de la seconde moitié du film jusqu'au duel final.",
+      "imagePrompt": "Stark black-and-white infrared cinema portrait of Feyd-Rautha Harkonnen, completely bald pale menacing young warrior with no eyebrows, sculpted black organic armor, holding twin curved black daggers in colossal brutalist arena under a black sun, razor-sharp contrast, 65mm --ar 16:9",
+      "videoPrompt": "High-contrast monochrome slow-motion shot of Feyd-Rautha twirling his curved daggers with lethal grace while ink-black fireworks burst across a white sky behind him",
+      "spStudioConfig": {
+        "body": "athletic",
+        "skinColor": "#cbd5e1",
+        "hair": "none",
+        "hairColor": "#14161a",
+        "eyes": "angry",
+        "eyeColor": "#0f172a",
+        "eyebrows": "none",
+        "mouth": "smirk",
+        "facial": "makeup",
+        "glasses": "none",
+        "hat": "none",
+        "hatColor": "#0f172a",
+        "outfit": "armor",
+        "outfitColor": "#0f172a",
+        "outfitAccent": "#f8fafc",
+        "neck": "choker",
+        "prop": "sword",
+        "aura": "noir",
+        "bg": "solid",
+        "bgColor": "#0f172a"
+      },
+      "image": ""
+    },
+    {
+      "id": 206,
+      "name": "Baron Vladimir Harkonnen",
+      "archetype": "Ombre",
+      "avatarSource": "custom_sp",
+      "appearance": "Masse humaine colossale et glabre, maintenue en lévitation perpétuelle par un harnais de suspenseurs antigravité implanté dans sa colonne. Peau cireuse et luisante, crâne chauve massif, regard petit et perçant d'une intelligence cynique. Drapé dans une cape noire monumentale qui traîne au sol lorsqu'il flotte au-dessus de ses interlocuteurs pour les écraser physiquement. Voix caverneuse, lente et suave, presque paternelle dans sa cruauté, ponctuée de soupirs de délectation.",
+      "wound": "Sa haine obsessionnelle envers la Maison Atréides et son humiliation face à la guérilla Fremen qui ruine sa fortune d'épice.",
+      "lie": "La peur, l'argent et la force industrielle finissent toujours par broyer les idéalistes et les peuples du désert.",
+      "want": "Rétablir le monopole absolu de l'Épice, anéantir les Fremen et placer sa Maison sur le trône impérial via Feyd-Rautha.",
+      "need": "Comprendre trop tard que sa propre arrogance a engendré l'homme qui va l'exécuter.",
+      "fear": "Perdre la faveur de l'Empereur, sombrer dans la ruine financière et mourir impuissant au sol sans ses suspenseurs.",
+      "defenseMechanism": "Domination physique par la hauteur (lévitation), cruauté calculée et mépris absolu pour la vie humaine.",
+      "moralCode": "Machiavélisme intégral : toute vie n'est qu'une ressource extractible au même titre que l'Épice.",
+      "secret": "Il est le père biologique secret de Dame Jessica — et donc le grand-père de Paul Atréides.",
+      "attachmentStyle": "Opportuniste et instrumental : jette son neveu Rabban dès qu'il échoue et mise froidement sur Feyd-Rautha.",
+      "psychProfile": "Incarne le capitalisme extractiviste colonial poussé à son paroxysme monstrueux. Monstre patient et raffiné dont la chute physique — réduit à ramper sur le sol de la salle du trône — rend sa fin d'autant plus saisissante.",
+      "arcStart": "Tyran tout-puissant orchestrant depuis Giedi Prime le remplacement de Rabban par Feyd-Rautha pour écraser le Nord d'Arrakis.",
+      "arcEnd": "Colosse déchu, privé de ses suspenseurs dans la salle du trône d'Arrakeen, rampant pathétiquement vers son siège avant d'être exécuté par son petit-fils Paul.",
+      "q_arch_1": "Représente la corruption impériale et l'avidité industrielle face à l'écologie sacrée des Fremen.",
+      "q_arch_2": "Sa mort brutale au début du climax libère la place pour le duel générationnel entre Paul et Feyd-Rautha.",
+      "imagePrompt": "Ominous low-angle shot of colossal Baron Vladimir Harkonnen floating in dark brutalist throne room draped in sweeping black robes, stark chiaroscuro lighting gleaming off pale bald head, menacing stillness, 65mm --ar 16:9",
+      "videoPrompt": "Slow ominous upward camera tilt as the monumental black-cloaked silhouette of Baron Harkonnen glides effortlessly through mist and shadow",
+      "spStudioConfig": {
+        "body": "broad",
+        "skinColor": "#cbd5e1",
+        "hair": "none",
+        "hairColor": "#14161a",
+        "eyes": "skeptic",
+        "eyeColor": "#0f172a",
+        "eyebrows": "angry",
+        "mouth": "frown",
+        "facial": "none",
+        "glasses": "none",
+        "hat": "none",
+        "hatColor": "#0f172a",
+        "outfit": "cape",
+        "outfitColor": "#0f172a",
+        "outfitAccent": "#334155",
+        "neck": "none",
+        "prop": "none",
+        "aura": "noir",
+        "bg": "studio",
+        "bgColor": "#0f172a"
+      },
+      "image": ""
+    },
+    {
+      "id": 207,
+      "name": "Princesse Irulan",
+      "archetype": "Messager",
+      "avatarSource": "custom_sp",
+      "appearance": "Jeune femme aristocratique de 24 ans à l'allure sculpturale et glaciale. Silhouette élancée, port de tête d'impératrice, cheveux blonds tirés sous des coiffes avant-gardistes en cotte de mailles d'argent ou de perles métalliques. Robes minimalistes ivoire, crème ou noir jais aux lignes géométriques monacales. Regard bleu-gris analytique, attentif aux moindres micro-expressions de son père et de la Révérende Mère Mohiam. Gestuelle mesurée, quasi immobile ; elle enregistre ses réflexions historiques dans un stylet vocal gravé. Voix limpide, cultivée et posée.",
+      "wound": "Avoir grandi comme un pion dynastique entre un père affaibli et l'Ordre Bene Gesserit qui lui dicte jusqu'à ses pensées.",
+      "lie": "L'intelligence politique et la diplomatie de cour peuvent encore préserver l'équilibre de l'Imperium sans bain de sang.",
+      "want": "Découvrir la vérité sur la survie de Paul Atréides, protéger la vie de son père Shaddam IV et stabiliser le trône.",
+      "need": "Accepter d'entrer dans l'arène politique réelle en épousant Paul pour sauver sa Maison, quitte à renoncer à l'amour.",
+      "fear": "Voir son père exécuté publiquement et l'Imperium basculer dans un chaos incontrôlable.",
+      "defenseMechanism": "Distance d'historienne : elle observe les tragédies politiques en les mettant immédiatement en récit pour garder son sang-froid.",
+      "moralCode": "Sens de l'État, dignité silencieuse et lucidité sans complaisance, y compris envers les crimes de son propre père.",
+      "secret": "Elle admire secrètement l'intégrité du défunt Duc Leto et sait très tôt que son père a commis une faute morale et stratégique irréparable.",
+      "attachmentStyle": "Réservée et loyale envers son père malgré ses fautes ; aborde son mariage politique avec Paul avec une froide noblesse.",
+      "psychProfile": "Narratrice-témoin et stratège silencieuse. Elle sert de pont entre le drame intime du désert et les coulisses géopolitiques de l'Imperium, offrant une perspective lucide sur l'ascension de Muad'Dib.",
+      "arcStart": "Observatrice de cour sur Kaitain, première à deviner que Paul Atréides est vivant et à alerter son père.",
+      "arcEnd": "Future Impératrice consort qui accepte calmement le mariage politique avec Paul pour sauver la vie de son père, scellant la rupture entre Paul et Chani.",
+      "q_arch_1": "Ouvre le film par ses chroniques vocales et ancre les enjeux politiques galactiques au-delà du désert d'Arrakis.",
+      "q_arch_2": "Sa décision calme d'accepter le mariage est l'étincelle qui brise définitivement le lien amoureux entre Paul et Chani.",
+      "imagePrompt": "Editorial cinema portrait of Princess Irulan in avant-garde silver chainmail headdress and minimalist ivory sculptural gown, serene pale contemplative expression in cold marble garden on Kaitain, soft diffused daylight, 65mm --ar 16:9",
+      "videoPrompt": "Slow orbital steadicam shot around Princess Irulan recording her imperial chronicle in a vast minimalist courtyard as shadows lengthen",
+      "spStudioConfig": {
+        "body": "slim",
+        "skinColor": "#fde2c8",
+        "hair": "bun",
+        "hairColor": "#d9a441",
+        "eyes": "normal",
+        "eyeColor": "#94a3b8",
+        "eyebrows": "natural",
+        "mouth": "neutral",
+        "facial": "earrings",
+        "glasses": "none",
+        "hat": "tiara",
+        "hatColor": "#f8fafc",
+        "outfit": "gala",
+        "outfitColor": "#f8fafc",
+        "outfitAccent": "#fbbf24",
+        "neck": "pendant",
+        "prop": "scroll",
+        "aura": "none",
+        "bg": "studio",
+        "bgColor": "#334155"
+      },
+      "image": ""
+    },
+    {
+      "id": 208,
+      "name": "Empereur Shaddam IV",
+      "archetype": "Gardien du Seuil",
+      "avatarSource": "custom_sp",
+      "appearance": "Souverain âgé de 65 à 70 ans, mince et sec, au visage fatigué et aristocratique marqué par la retenue. Cheveux gris-blanc coiffés en arrière, regard las mais encore fier. Porte des tuniques impériales minimalistes gris anthracite et or mat, sans ostentation vulgaire, tranchant avec la démesure grotesque du Baron Harkonnen. Entouré en permanence par le mur silencieux de sa garde d'élite Sardaukar en armure blanche. Voix sèche, basse et mesurée, habituée à être obéie sur un simple murmure.",
+      "wound": "La paranoïa d'un monarque vieillissant sans héritier mâle, convaincu que la popularité du Duc Leto menaçait de renverser sa dynastie Corrino.",
+      "lie": "L'ordre impérial millénaire et mes légions Sardaukar sont trop puissants pour être renversés par des nomades du désert.",
+      "want": "Écraser rapidement l'insurrection d'Arrakis, reprendre le contrôle de l'Épice et mourir sur le Trône du Lion d'Or.",
+      "need": "Regarder en face la lâcheté de son complot contre son propre cousin Leto.",
+      "fear": "Finir humilié devant tout le Landsraad et voir sa fille Irulan payer le prix de ses erreurs.",
+      "defenseMechanism": "Froideur protocolaire, délégation des crimes sales aux Harkonnen et déni de la gravité de la révolte jusqu'à son arrivée sur Arrakis.",
+      "moralCode": "Raison d'État absolue : un souverain peut trahir son meilleur ami si le trône semble menacé.",
+      "secret": "Il avait une réelle affection pour le Duc Leto (« C'était un homme faible, il gouvernait avec son cœur ») et porte une culpabilité sourde qu'il tente de noyer dans le cynisme.",
+      "attachmentStyle": "Distant avec tous sauf avec sa fille Irulan, seul être capable de lui dire la vérité en face.",
+      "psychProfile": "Figure crépusculaire de l'Ancien Régime. Moins un monstre qu'un bureaucrate impérial dépassé par l'Histoire, qui découvre trop tard que son assassinat politique a accouché d'un adversaire infiniment plus redoutable que Leto.",
+      "arcStart": "Monarque lointain dans les jardins immaculés de Kaitain, observant avec irritation l'effondrement de la production d'épice.",
+      "arcEnd": "Empereur vaincu, forcé de s'agenouiller devant le fils de l'homme qu'il a assassiné et d'embrasser sa chevalière ducale pour sauver sa vie et celle de sa fille.",
+      "q_arch_1": "Gardien ultime du pouvoir impérial que Paul doit briser physiquement et symboliquement dans l'Acte III.",
+      "q_arch_2": "Sa capitulation met fin à dix mille ans d'équilibre impérial et ouvre une ère d'incertitude sanglante.",
+      "imagePrompt": "Austere cinema portrait of aging Emperor Shaddam IV in minimalist slate-grey and muted gold imperial robes standing before monumental glass viewports on Arrakeen, white-armored Sardaukar guards blurred behind him, sandstorm light, 65mm --ar 16:9",
+      "videoPrompt": "Symmetrical wide shot of Emperor Shaddam IV stepping down the colossal silver ramp of his imperial ship into the roaring ochre wind of Arrakis",
+      "spStudioConfig": {
+        "body": "elder",
+        "skinColor": "#fde2c8",
+        "hair": "slick",
+        "hairColor": "#e2e8f0",
+        "eyes": "tired",
+        "eyeColor": "#94a3b8",
+        "eyebrows": "thick",
+        "mouth": "frown",
+        "facial": "stubble",
+        "glasses": "none",
+        "hat": "crown",
+        "hatColor": "#d97706",
+        "outfit": "trench",
+        "outfitColor": "#334155",
+        "outfitAccent": "#fbbf24",
+        "neck": "medal",
+        "prop": "none",
+        "aura": "none",
+        "bg": "castle",
+        "bgColor": "#334155"
+      },
+      "image": ""
+    },
+    {
+      "id": 209,
+      "name": "Gurney Halleck",
+      "archetype": "Allié",
+      "avatarSource": "custom_sp",
+      "appearance": "Vétéran quinquagénaire massif et carré, visage buriné traversé par une longue cicatrice pâle héritée des fosses d'esclaves Harkonnen. Cheveux gris ras, barbe courte rugueuse, regard d'acier brûlant d'une loyauté féroce. Porte un équipement de contrebandier du désert rapiécé puis un distille renforcé, toujours armé de sa lame courte et de sa balisette de fortune. Voix rocailleuse et puissante, capable de passer d'un éclat de rire chaleureux à une rage glaciale dès qu'on prononce le nom Harkonnen.",
+      "wound": "Avoir survécu au massacre d'Arrakeen alors que son Duc Leto et ses hommes tombaient tous, et avoir vécu des années dans la certitude que Paul était mort.",
+      "lie": "Seule la vengeance totale par le sang et les ogives atomiques peut apaiser le deuil de la Maison Atréides.",
+      "want": "Retrouver son jeune seigneur Paul, exterminer Rabban de ses propres mains et restaurer l'honneur des Atréides.",
+      "need": "Ne pas laisser sa soif de vengeance aveugler Paul ni étouffer l'humanité qui reste en son élève.",
+      "fear": "Faillir une seconde fois à son serment de protéger l'héritier Atréides.",
+      "defenseMechanism": "Discipline militaire rugueuse, humour bourru de soldat et rage canalisée en efficacité tactique implacable.",
+      "moralCode": "Fidélité indéfectible au serment féodal Atréides : il suit son Duc jusqu'en enfer sans jamais discuter un ordre une fois décidé.",
+      "secret": "Il détient la localisation exacte de la cache secrète contenant les ogives atomiques familiales des Atréides — l'arme qui rendra la victoire de Paul possible.",
+      "attachmentStyle": "Loyal comme un frère d'armes et un oncle protecteur : dévouement total envers Paul, méfiance farouche envers les manœuvres mystiques de Jessica.",
+      "psychProfile": "Contrepoids militaire et terrestre face au mysticisme Fremen. Là où Stilgar pousse Paul vers le mythe religieux, Gurney le pousse vers la guerre totale et la vengeance dynastique — deux forces différentes qui convergent tragiquement vers le même destin.",
+      "arcStart": "Chef de bande de contrebandiers d'épice amer et survivant hanté par le deuil, persuadé d'être le dernier Atréides vivant.",
+      "arcEnd": "Commandant des forces de frappe Fremen lors de la bataille d'Arrakeen, qui abat enfin Rabban au corps-à-corps et salue l'avènement de l'Empereur Paul.",
+      "q_arch_1": "Son retour dans l'Acte II reconnecte Paul à son identité passée de Duc Atréides juste avant le basculement vers le Sud.",
+      "q_arch_2": "En livrant les ogives atomiques à Paul, il lui donne littéralement la clé du chantage impérial.",
+      "imagePrompt": "Gritty portrait of Gurney Halleck, rugged 55yo battle-scarred veteran warrior with prominent cheek scar, short grey beard, battered desert mercenary armor and stillsuit, determined fiery eyes in golden Arrakis dust, 65mm --ar 16:9",
+      "videoPrompt": "Tight handheld tracking shot of Gurney Halleck striding through swirling battle smoke during the assault on Arrakeen, sword drawn",
+      "spStudioConfig": {
+        "body": "broad",
+        "skinColor": "#e8be96",
+        "hair": "short",
+        "hairColor": "#94a3b8",
+        "eyes": "angry",
+        "eyeColor": "#1e3a8a",
+        "eyebrows": "thick",
+        "mouth": "grit",
+        "facial": "scar",
+        "glasses": "none",
+        "hat": "none",
+        "hatColor": "#78350f",
+        "outfit": "western",
+        "outfitColor": "#78350f",
+        "outfitAccent": "#94a3b8",
+        "neck": "none",
+        "prop": "guitar",
+        "aura": "embers",
+        "bg": "desert",
+        "bgColor": "#b45309"
+      },
+      "image": ""
+    }
+  ],
+  "locations": [
+    {
+      "id": 301,
+      "name": "Sietch Tabr (Nord d'Arrakis)",
+      "prefix": "INT.",
+      "narrativeRole": "Refuge / Cœur Tribal",
+      "description": "Cité troglodyte creusée au cœur des falaises rocheuses du Nord, abritant des bassins d'eau sacrés, des galeries taillées dans la pierre et des ateliers de fabrication de distilles.",
+      "atmosphere": "Chaleur minérale, poussière dorée traversée par des puits de lumière zénithaux, murmures collectifs.",
+      "soundAmbience": "Gouttes d'eau précieuses résonnant sur la pierre, grondement lointain du vent extérieur, chants sourds.",
+      "props": "Bassins d'eau sacrée, distilles suspendus, tentures ocre, lampes à huile.",
+      "image": "",
+      "imagePrompt": "Colossal underground sandstone cavern of Sietch Tabr, shafts of golden desert sunlight cutting through dust, sacred blue water reservoir, brutalist organic architecture, 65mm --ar 16:9",
+      "videoPrompt": "Slow tracking shot through crowded stone corridors of Sietch Tabr illuminated by warm shafts of desert light",
+      "s3dPreset": {
+        "env": "desert",
+        "light": "golden",
+        "prop": "none",
+        "focal": 35
+      }
+    },
+    {
+      "id": 302,
+      "name": "Dunes du Désert Profond",
+      "prefix": "EXT.",
+      "narrativeRole": "Terre d'Épreuve",
+      "description": "Océan infini de dunes sculptées par le vent où règnent les vers géants Shai-Hulud et les tempêtes de Coriolis.",
+      "atmosphere": "Soleil écrasant ocre-cuivre, poussière d'épice scintillant dans l'air, silence immense avant le grondement des vers.",
+      "soundAmbience": "Sifflement du vent sur les crêtes, martèlement rythmique du thumper, rugissement tellurique de Shai-Hulud.",
+      "props": "Marteur (thumper), crochets à ver, épaves de moissonneuses Harkonnen.",
+      "image": "",
+      "imagePrompt": "Vast endless ochre dunes of Arrakis at sunset, tiny silhouette of a lone Fremen warrior standing on a razor-sharp ridge, shimmering spice dust in the air, IMAX 65mm --ar 16:9",
+      "videoPrompt": "Aerial wide shot gliding over monumental sunlit sand dunes as a massive underground ripple surges beneath the sand",
+      "s3dPreset": {
+        "env": "desert",
+        "light": "sunset",
+        "prop": "none",
+        "focal": 24
+      }
+    },
+    {
+      "id": 303,
+      "name": "Arène de Giedi Prime",
+      "prefix": "EXT.",
+      "narrativeRole": "Antre de l'Ombre",
+      "description": "Colisée brutaliste titanesque sous un soleil noir qui avale toutes les couleurs, laissant place à un noir et blanc infrarouge glacial.",
+      "atmosphere": "Monochrome radical noir et blanc, géométrie oppressante, foule fanatique en silence absolu ou hurlements synchronisés.",
+      "soundAmbience": "Percussions industrielles sourdes, sifflement des feux d'artifice noirs, cliquetis métallique des lames.",
+      "props": "Sable blanc-gris, loge impériale flottante, feux d'artifice d'encre noire.",
+      "image": "",
+      "imagePrompt": "Colossal brutalist gladiator arena on Giedi Prime under a black sun, pure high-contrast infrared monochrome black and white, ink-black fireworks exploding in white sky, 65mm --ar 16:9",
+      "videoPrompt": "Dramatic overhead crane shot descending into the stark monochrome arena of Giedi Prime as black fireworks bloom in slow motion",
+      "s3dPreset": {
+        "env": "industrial",
+        "light": "noir",
+        "prop": "none",
+        "focal": 28
+      }
+    },
+    {
+      "id": 304,
+      "name": "Sanctuaire du Sud (Caverne de l'Eau de Vie)",
+      "prefix": "INT.",
+      "narrativeRole": "Caverne la Plus Profonde",
+      "description": "Temple souterrain monumental dans le Sud fondamentaliste, où reposent l'Eau de Vie bleue et les assemblées de millions de Fremen.",
+      "atmosphere": "Clair-obscur sacré, fumée d'encens d'épice, lueur bleu électrique de la fiole d'Eau de Vie.",
+      "soundAmbience": "Psalmodies graves, souffle ralenti, bourdonnement hypnotique de la prescience.",
+      "props": "Fiole d'Eau de Vie bleue, autel de pierre brute, bannières tribales.",
+      "image": "",
+      "imagePrompt": "Monumental cavernous temple in southern Arrakis filled with thousands of hooded Fremen, dramatic shafts of amber light, glowing cobalt vial of Water of Life --ar 16:9",
+      "videoPrompt": "Slow reverent push-in toward a stone altar where a glowing blue vial of Water of Life rests in flickering torchlight",
+      "s3dPreset": {
+        "env": "cave",
+        "light": "dramatic",
+        "prop": "none",
+        "focal": 50
+      }
+    },
+    {
+      "id": 305,
+      "name": "Plaine d'Arrakeen (Mur du Bouclier)",
+      "prefix": "EXT.",
+      "narrativeRole": "Champ de Bataille Final",
+      "description": "Chaîne montagneuse protégeant le bassin d'Arrakeen des tempêtes de sable, fracassée par les ogives atomiques des Atréides pour ouvrir la charge des vers.",
+      "atmosphere": "Apocalyptique : ciel saturé de tempête ocre, éclairs statiques, nuages de poussière hauts de plusieurs kilomètres.",
+      "soundAmbience": "Déflagrations atomiques sourdes, grondement simultané de dizaines de vers géants, cris de guerre Fremen.",
+      "props": "Vaisseau sphérique de l'Empereur, barges Sardaukar, brèche fumante du Mur du Bouclier.",
+      "image": "",
+      "imagePrompt": "Colossal sandstorm breaching a shattered mountain shield wall on Arrakis, giant sandworms emerging from golden dust clouds toward a monumental silver imperial ship, epic scale IMAX --ar 16:9",
+      "videoPrompt": "Sweeping epic aerial tracking shot of giant sandworms bursting through a breached mountain wall amid a golden sandstorm",
+      "s3dPreset": {
+        "env": "desert",
+        "light": "storm",
+        "prop": "none",
+        "focal": 24
+      }
+    },
+    {
+      "id": 306,
+      "name": "Salle du Trône Impérial (Arrakeen)",
+      "prefix": "INT.",
+      "narrativeRole": "Climax & Couronnement",
+      "description": "Vaste nef de métal sombre et de verre blindé au cœur du vaisseau-palais de l'Empereur, ouverte sur le chaos du désert.",
+      "atmosphere": "Froideur impériale, lumière rasante grise et dorée filtrant à travers la poussière extérieure, tension électrique.",
+      "soundAmbience": "Silence pesant de la cour, souffle haletant des duellistes, choc sec des lames.",
+      "props": "Trône impérial démontable, tapis de cérémonie, cercle de duel.",
+      "image": "",
+      "imagePrompt": "Monumental minimalist imperial throne room inside a spaceship on Arrakis, cold slate walls, massive viewport showing raging ochre sandstorm, central duel circle, 65mm --ar 16:9",
+      "videoPrompt": "Slow circling steadicam shot around two knife fighters locked in a silent deadly duel inside a brutalist imperial throne room",
+      "s3dPreset": {
+        "env": "interior",
+        "light": "cold",
+        "prop": "none",
+        "focal": 35
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": 401,
+      "name": "Krys (Lame en dent de Shai-Hulud)",
+      "category": "Arme / Symbole",
+      "status": "Intact",
+      "ownerCharId": 201,
+      "originLocId": 301,
+      "significance": "Dague sacrée Fremen qui ne doit jamais être rengainée sans avoir versé le sang ; instrument du duel final contre Feyd-Rautha.",
+      "description": "Lame blanc-laiteux sculptée dans une dent de ver des sables, légèrement incurvée, équilibrée pour le combat sans bouclier.",
+      "image": "",
+      "imagePrompt": "Macro cinema shot of a milky-white Crysknife carved from a giant sandworm tooth resting on dark basalt stone, golden desert dust, 65mm --ar 16:9",
+      "videoPrompt": "Slow macro pan along the translucent white edge of a Fremen Crysknife catching amber light"
+    },
+    {
+      "id": 402,
+      "name": "Crochets à Ver (Marteaux-faiseurs)",
+      "category": "Outil rituel",
+      "status": "Intact",
+      "ownerCharId": 201,
+      "originLocId": 302,
+      "significance": "Permettent d'écarter les anneaux d'un ver géant pour le chevaucher et scellent l'adoption de Paul chez les Fremen.",
+      "description": "Longues perches en alliage usé terminées par des grappins recourbés, accompagnées d'un marteur mécanique (thumper).",
+      "image": "",
+      "imagePrompt": "Weathered metallic Fremen maker hooks and mechanical thumper planted in golden Arrakis sand, windblown dust, shallow depth of field --ar 16:9",
+      "videoPrompt": "Close-up of a rhythmic mechanical thumper pounding the sand while sand grains bounce around it"
+    },
+    {
+      "id": 403,
+      "name": "Eau de Vie (Bile bleue de Ver)",
+      "category": "Artefact / MacGuffin",
+      "status": "Consommé",
+      "ownerCharId": 203,
+      "originLocId": 304,
+      "significance": "Poison mortel pour tout homme qui débloque la prescience absolue chez Paul et réveille le Kwisatz Haderach.",
+      "description": "Liquide bleu cobalt luminescent contenu dans une fiole scellée, extrait d'un jeune ver des sables noyé rituellement.",
+      "image": "",
+      "imagePrompt": "Small ancient glass vial glowing with electric cobalt-blue liquid Water of Life held in weathered hands inside a dark sandstone cavern --ar 16:9",
+      "videoPrompt": "Extreme close-up of luminous cobalt-blue liquid swirling inside a ritual vial"
+    },
+    {
+      "id": 404,
+      "name": "Chevalière Ducale Atréides",
+      "category": "Symbole / Héritage",
+      "status": "Intact",
+      "ownerCharId": 201,
+      "originLocId": 306,
+      "significance": "Sceau du faucon de son père Leto ; Paul la cache d'abord puis la remet à son doigt lorsqu'il réclame le trône.",
+      "description": "Anneau massif en métal sombre gravé du faucon de la Maison Atréides.",
+      "image": "",
+      "imagePrompt": "Close-up of the dark steel Atreides ducal signet ring engraved with a hawk resting on golden desert sand, dramatic rim light --ar 16:9",
+      "videoPrompt": "Close-up of Paul sliding the Atreides hawk signet ring slowly onto his thumb"
+    },
+    {
+      "id": 405,
+      "name": "Ogives Atomiques Familiales",
+      "category": "Arme stratégique",
+      "status": "Utilisé",
+      "ownerCharId": 201,
+      "originLocId": 305,
+      "significance": "Permettent de briser le Mur du Bouclier et de menacer de détruire définitivement les champs d'épice de l'Imperium.",
+      "description": "Arsenal nucléaire secret de la Maison Atréides dissimulé dans les roches profondes d'Arrakis.",
+      "image": "",
+      "imagePrompt": "Massive subterranean vault inside desert rock revealing sleek dark metallic Atreides atomic warheads illuminated by cold emergency lamps --ar 16:9",
+      "videoPrompt": "Slow reveal shot as heavy blast doors part to expose the secret Atreides atomic warheads"
+    }
+  ],
+  "canonFacts": [
+    {
+      "id": 501,
+      "title": "L'Eau de Vie est mortelle pour les hommes — seul le Kwisatz Haderach peut y survivre",
+      "category": "Règle de l'univers",
+      "certainty": "Canon établi",
+      "timeframe": "Avant l'Acte II",
+      "details": "Dame Jessica survit en la transmutant en tant que Bene Gesserit, ce qui éveille prématurément sa fille à naître Alia. Lorsque Paul la boit au Sud, il frôle la mort avant d'accéder à la prescience totale.",
+      "image": "",
+      "imagePrompt": "",
+      "videoPrompt": ""
+    },
+    {
+      "id": 502,
+      "title": "La prophétie du Lisan al-Gaib a été implantée par la Missionaria Protectiva des Bene Gesserit",
+      "category": "Secret / Révélation",
+      "certainty": "Canon établi",
+      "timeframe": "Des siècles avant l'histoire",
+      "details": "Les Fremen du Sud prennent pour une révélation divine un outil de survie politique préparé depuis des siècles — ce que Chani dénonce et que Paul finit par exploiter.",
+      "image": "",
+      "imagePrompt": "",
+      "videoPrompt": ""
+    },
+    {
+      "id": 503,
+      "title": "Dame Jessica est la fille secrète du Baron Vladimir Harkonnen",
+      "category": "Secret / Révélation",
+      "certainty": "Canon établi",
+      "timeframe": "Révélé dans l'Épreuve Suprême",
+      "details": "Paul découvre après avoir bu l'Eau de Vie qu'il porte le sang des Harkonnen — expliquant la brutalité dont il est capable pour survivre.",
+      "image": "",
+      "imagePrompt": "",
+      "videoPrompt": ""
+    },
+    {
+      "id": 504,
+      "title": "Arrakis est divisée entre le Nord pragmatique (Chani) et le Sud fondamentaliste",
+      "category": "Règle de l'univers",
+      "certainty": "Canon établi",
+      "timeframe": "Dès l'Acte I",
+      "details": "Cette fracture interne structure tout le dilemme moral de Paul : rester au Nord comme guérillero, ou descendre au Sud et déclencher le fanatisme.",
+      "image": "",
+      "imagePrompt": "",
+      "videoPrompt": ""
+    },
+    {
+      "id": 505,
+      "title": "Celui qui peut détruire une chose la contrôle absolument (le chantage à l'Épice)",
+      "category": "Règle de l'univers",
+      "certainty": "Canon établi",
+      "timeframe": "Climax Acte III",
+      "details": "En pointant les ogives atomiques sur les champs d'épice, Paul paralyse la Guilde Spatiale et contraint l'Empereur à capituler.",
+      "image": "",
+      "imagePrompt": "",
+      "videoPrompt": ""
+    },
+    {
+      "id": 506,
+      "title": "Le soleil noir de Giedi Prime rend toute l'arène Harkonnen strictement monochrome",
+      "category": "Fait de départ",
+      "certainty": "Canon établi",
+      "timeframe": "Acte II",
+      "details": "Contraste visuel radical entre la chaleur ocre vivante d'Arrakis et la froideur industrielle mortifère des Harkonnen.",
+      "image": "",
+      "imagePrompt": "",
+      "videoPrompt": ""
+    },
+    {
+      "id": 507,
+      "title": "Marcher sans rythme attire moins les vers ; le marteur (thumper) les convoque",
+      "category": "Règle de l'univers",
+      "certainty": "Canon établi",
+      "timeframe": "Initiation Acte I",
+      "details": "Premier apprentissage concret de Paul auprès de Chani, qui culmine lors de la chevauchée de Shai-Hulud.",
+      "image": "",
+      "imagePrompt": "",
+      "videoPrompt": ""
+    },
+    {
+      "id": 508,
+      "title": "Les Grandes Maisons en orbite refusent l'ascension de Paul — déclenchant le Jihad",
+      "category": "Chronologie",
+      "certainty": "Canon établi",
+      "timeframe": "Résolution Acte III",
+      "details": "La victoire sur Arrakis ne clôt pas le conflit : elle ouvre la guerre sainte que Paul redoutait depuis le début.",
+      "image": "",
+      "imagePrompt": "",
+      "videoPrompt": ""
+    }
+  ],
+  "scenes": {
+    "0": [
+      {
+        "id": 601,
+        "heading": "INT. GROTTE DU DÉSERT - NUIT (BROUILLON)",
+        "synopsis": "Idée de scène additionnelle : Paul et Chani partagent un moment de silence rare sous les deux lunes d'Arrakis avant l'attaque du Sietch Tabr. Paul grave le nom d'une constellation de Caladan dans le sable puis l'efface d'un geste.",
+        "dialogue": "CHANI\nSur ton monde, l'eau tombe vraiment du ciel ?\n\nPAUL\nSans jamais s'arrêter. Mais je préfère ce désert, tant que tu es à côté de moi.",
+        "conflict": "Dernière bulle d'intimité humaine avant que la guerre ne les sépare définitivement.",
+        "beatType": "apaisement",
+        "locationId": 302,
+        "characterIds": [
+          201,
+          202
+        ],
+        "image": "",
+        "imagePrompt": "Intimate night shot of Paul and Chani resting beneath two luminous moons over Arrakis dunes, soft silver rim light --ar 16:9",
+        "videoPrompt": "Gentle slow push-in on Paul drawing a star pattern in the sand beside Chani under moonlight"
+      }
+    ],
+    "1": [
+      {
+        "id": 602,
+        "heading": "EXT. CRÊTE ROCHEUSE D'ARRAKIS - CRÉPUSCULE",
+        "synopsis": "Une éclipse embrase l'horizon. En voix off, la Princesse Irulan consigne dans son journal ses doutes : le jeune Paul Atréides est-il vraiment mort ? Dans les roches du Nord, la colonne de Stilgar progresse en silence, escortant Paul et Jessica.",
+        "dialogue": "IRULAN (V.O.)\nMon père a détruit la Maison Atréides par peur. Mais sur Arrakis, le désert ne rend jamais ses morts.\n\nSTILGAR\nPersonne ne bouge. Patrouille Harkonnen à l'est.",
+        "conflict": "Survivre au trajet vers le Sietch Tabr sans révéler la position de la tribu.",
+        "beatType": "progression",
+        "locationId": 302,
+        "characterIds": [
+          201,
+          202,
+          203,
+          204,
+          207
+        ],
+        "image": "",
+        "imagePrompt": "Silhouettes of Fremen warriors climbing a steep jagged desert ridge against a burning orange eclipse sky on Arrakis, 65mm IMAX --ar 16:9",
+        "videoPrompt": "Wide sweeping drone shot following hooded Fremen ascending a backlit volcanic ridge at twilight"
+      }
+    ],
+    "2": [
+      {
+        "id": 603,
+        "heading": "EXT. FAILLE ROCHEUSE - CRÉPUSCULE",
+        "synopsis": "Des soldats Harkonnen lévitent silencieusement le long de la paroi pour encercler les Fremen. Paul et Chani contre-attaquent en duo, abattant l'ornithoptère d'appui et récupérant l'eau des corps ennemis.",
+        "dialogue": "CHANI\nTu te bats comme un guerrier, étranger. Mais tu respires encore trop fort.",
+        "conflict": "Neutraliser l'embuscade avant que les Harkonnen ne donnent l'alerte radio.",
+        "beatType": "confrontation",
+        "locationId": 302,
+        "characterIds": [
+          201,
+          202,
+          204
+        ],
+        "image": "",
+        "imagePrompt": "Harkonnen soldiers floating silently up a vertical desert cliff face in dark bulbous armor against fiery dusk light, tense action frame --ar 16:9",
+        "videoPrompt": "Dynamic tracking shot of Fremen emerging from sand camouflage to ambush floating Harkonnen troopers"
+      },
+      {
+        "id": 604,
+        "heading": "INT. SIETCH TABR - SALLE DES EAUX - NUIT",
+        "synopsis": "À l'arrivée au Sietch, les soupçons d'espionnage pèsent sur Paul et Jessica. Pour sauver sa vie et celle de son fils, Jessica accepte de remplacer la Révérende Mère mourante et boit l'Eau de Vie bleue, transmutant le poison tout en éveillant la conscience de sa fille à naître.",
+        "dialogue": "JESSICA\n(haletante, les yeux révulsés)\nElle est éveillée… nous sommes deux maintenant.",
+        "conflict": "Survivre à un poison mortel tout en déclenchant l'engrenage religieux chez les Fremen.",
+        "beatType": "bascule",
+        "locationId": 301,
+        "characterIds": [
+          201,
+          203,
+          204
+        ],
+        "image": "",
+        "imagePrompt": "Lady Jessica convulsing in a sacred candlelit stone chamber of Sietch Tabr, glowing cobalt-blue liquid on her lips, Fremen women chanting in circle --ar 16:9",
+        "videoPrompt": "Intense handheld close-up on Jessica as the blue poison takes effect and shadows dance across the cavern walls"
+      }
+    ],
+    "3": [
+      {
+        "id": 605,
+        "heading": "INT. GALERIES DU SIETCH TABR - JOUR",
+        "synopsis": "Les fidèles s'écartent avec révérence sur le passage de Paul en murmurant « Lisan al-Gaib ». Paul confronte sa mère : il refuse d'exploiter la superstition du Sud, car ses visions lui montrent des milliards de morts en son nom.",
+        "dialogue": "PAUL\nJe ne suis pas leur Messie, mère. Si je vais dans le Sud, tout brûle.\n\nJESSICA\nLes faibles ont besoin de croire, Paul. C'est ainsi que nous survivrons.",
+        "conflict": "Fracture morale entre Paul (qui refuse le fanatisme) et Jessica (qui l'orchestre froidement).",
+        "beatType": "confrontation",
+        "locationId": 301,
+        "characterIds": [
+          201,
+          203
+        ],
+        "image": "",
+        "imagePrompt": "Tense two-shot of Paul confronting Lady Jessica in a sunlit dusty stone corridor of Sietch Tabr, dramatic side lighting --ar 16:9",
+        "videoPrompt": "Slow dolly-in between Paul and Jessica as whispered voices echo down the stone gallery"
+      }
+    ],
+    "4": [
+      {
+        "id": 606,
+        "heading": "EXT. DUNES DU NORD - AUBE",
+        "synopsis": "Chani enseigne à Paul la marche sans rythme dans le sable profond, l'art de lire le vent et l'humilité devant le désert. Entre rires complices et leçons de survie, un amour sincère naît entre eux.",
+        "dialogue": "CHANI\nNe marche pas comme un roi, Paul. Écoute le sable. Il te dira quand bouger.\n\nPAUL\nJe ne veux rien d'autre que marcher à ton pas.",
+        "conflict": "Paul doit dépouiller son passé d'héritier pour être accepté pour ce qu'il est vraiment.",
+        "beatType": "apaisement",
+        "locationId": 302,
+        "characterIds": [
+          201,
+          202,
+          204
+        ],
+        "image": "",
+        "imagePrompt": "Golden hour wide shot of Chani teaching Paul the irregular Fremen sandwalk across sweeping sunlit dunes, warm intimate cinema mood --ar 16:9",
+        "videoPrompt": "Low tracking shot along boots stepping irregularly across untouched desert ripples at sunrise"
+      }
+    ],
+    "5": [
+      {
+        "id": 607,
+        "heading": "EXT. MER DE SABLE - PLEIN JOUR",
+        "synopsis": "Épreuve initiatique devant toute la tribu. Paul plante son marteur. Un ver géant titanesque surgit des profondeurs. Emporté par la vague de sable, Paul parvient à planter ses Crochets à Ver, escalade le colosse et le dirige à travers les dunes sous les acclamations de Stilgar.",
+        "dialogue": "STILGAR\n(les yeux brillants de larmes)\nIl a appelé un grand-père du désert ! Comme il était écrit !\n\nCHANI\n(murmurant)\nC'est juste un homme… un homme courageux.",
+        "conflict": "Dompter Shai-Hulud sans mourir — tout en alimentant malgré lui le mythe du prophète.",
+        "beatType": "bascule",
+        "locationId": 302,
+        "characterIds": [
+          201,
+          202,
+          204
+        ],
+        "image": "",
+        "imagePrompt": "Epic IMAX wide shot of Paul Atreides standing triumphantly atop a colossal sandworm surging through exploding waves of golden sand, holding maker hooks --ar 16:9",
+        "videoPrompt": "Exhilarating low-angle camera rushing alongside a gigantic sandworm as Paul pulls back on the hooks through roaring sand spray"
+      }
+    ],
+    "6": [
+      {
+        "id": 608,
+        "heading": "EXT. MOISSONNEUSE D'ÉPICE - FIN D'APRÈS-MIDI",
+        "synopsis": "Devenu Muad'Dib, Paul mène des raids fulgurants contre les moissonneuses Harkonnen. Lors d'une embuscade contre des contrebandiers, il retrouve son ancien maître d'armes Gurney Halleck, fou de rage et assoiffé de vengeance.",
+        "dialogue": "PAUL\nLes Harkonnen saignent. Chaque tonne d'épice détruite affaiblit le Baron.",
+        "conflict": "L'efficacité militaire de Paul attire l'attention directe de l'Empereur et durcit le conflit.",
+        "beatType": "progression",
+        "locationId": 302,
+        "characterIds": [
+          201,
+          202,
+          204,
+          209
+        ],
+        "image": "",
+        "imagePrompt": "Colossal burning Harkonnen spice harvester exploding in thick black smoke across golden Arrakis desert as Fremen fighters advance --ar 16:9",
+        "videoPrompt": "Shaky combat tracking shot of Fremen firing a rocket launcher at a massive spice harvester amidst billowing dust"
+      },
+      {
+        "id": 609,
+        "heading": "EXT. ARÈNE DE GIEDI PRIME - SOLEIL NOIR",
+        "synopsis": "Sous le soleil noir monochrome de Giedi Prime, le Baron célèbre l'anniversaire de son neveu Feyd-Rautha. Dans un combat truqué où le dernier prisonnier Atréides n'a pas été drogué, Feyd-Rautha démontre sa férocité clinique et reçoit le commandement d'Arrakis.",
+        "dialogue": "BARON HARKONNEN\nMon neveu… prends Arrakis. Écrase cette souris du désert.",
+        "conflict": "Un antagoniste enfin à la mesure de Paul entre dans l'arène narrative.",
+        "beatType": "revelation",
+        "locationId": 303,
+        "characterIds": [
+          205,
+          206
+        ],
+        "image": "",
+        "imagePrompt": "Stark black-and-white infrared cinema still of Feyd-Rautha fighting an Atreides prisoner in a gigantic brutalist arena, black fireworks blooming overhead --ar 16:9",
+        "videoPrompt": "Crisp monochrome slow-motion sequence of Feyd-Rautha ducking a sword slash and countering with brutal precision"
+      }
+    ],
+    "7": [
+      {
+        "id": 610,
+        "heading": "EXT./INT. SIETCH TABR - NUIT",
+        "synopsis": "Feyd-Rautha pilonne le Nord à l'artillerie lourde et rase le Sietch Tabr. Les survivants fuient dans les flammes. Gurney révèle à Paul que les ogives atomiques des Atréides sont intactes : Paul comprend qu'il doit descendre dans le Sud.",
+        "dialogue": "CHANI\nSi tu vas au Sud, tu deviendras exactement ce que tu redoutes.\n\nPAUL\nSi je reste ici, tu meurs. Tout le monde meurt.",
+        "conflict": "La destruction du refuge condamne le refus initial de Paul et le pousse vers l'abîme.",
+        "beatType": "rupture",
+        "locationId": 301,
+        "characterIds": [
+          201,
+          202,
+          204,
+          205,
+          209
+        ],
+        "image": "",
+        "imagePrompt": "Nighttime artillery bombardment shattering the cliffs of Sietch Tabr, glowing orange fireballs illuminating fleeing Fremen silhouettes --ar 16:9",
+        "videoPrompt": "Dramatic wide shot of massive explosions collapsing rock towers of Sietch Tabr while survivors evacuate into the night"
+      }
+    ],
+    "8": [
+      {
+        "id": 611,
+        "heading": "INT. SANCTUAIRE DU SUD - CHAMBRE DE L'EAU DE VIE - NUIT",
+        "synopsis": "Dans le silence glacial du Sud, Paul boit l'Eau de Vie bleue. Son cœur s'arrête presque. Dans un tourbillon de visions aveuglantes, il voit le passé, sa filiation secrète avec le Baron Harkonnen, et l'unique sentier étroit permettant la victoire. Chani, furieuse contre Jessica, verse une larme qui le ramène à la vie.",
+        "dialogue": "PAUL\n(ouvrant les yeux, voix transformée, calme et absolue)\nJe vois… un chemin étroit entre tous les futurs. Et je vois qui nous sommes vraiment, mère.",
+        "conflict": "Mort symbolique du jeune Paul ; naissance irréversible du Kwisatz Haderach.",
+        "beatType": "revelation",
+        "locationId": 304,
+        "characterIds": [
+          201,
+          202,
+          203
+        ],
+        "image": "",
+        "imagePrompt": "Paul lying motionless on a dark basalt slab in a dimly lit temple as Chani leans over him in tears, faint electric blue glow, tragic Renaissance chiaroscuro --ar 16:9",
+        "videoPrompt": "Slow overhead shot descending onto Paul's face as his eyes snap open with cold omniscient clarity"
+      }
+    ],
+    "9": [
+      {
+        "id": 612,
+        "heading": "INT. GRANDE ASSEMBLÉE DU SUD - JOUR",
+        "synopsis": "Devant des milliers de chefs Fremen divisés, Paul interrompt le conseil avec la Voix. Il révèle les secrets intimes de ses détracteurs, refuse de tuer Stilgar, puis proclame enfin son héritage de Duc et de Lisan al-Gaib. La foule explose dans une ferveur terrifiante tandis que Chani recule, glacée.",
+        "dialogue": "PAUL\nSilence ! Je suis Paul Muad'Dib Atréides, Duc d'Arrakis ! La Main de Dieu soit mon témoin : je suis la Voix venue d'ailleurs !\n\nFOULE FREMEN\nLisan al-Gaib ! Lisan al-Gaib !",
+        "conflict": "Paul conquiert une armée invincible au prix immédiat de la perte morale aux yeux de Chani.",
+        "beatType": "bascule",
+        "locationId": 304,
+        "characterIds": [
+          201,
+          202,
+          203,
+          204,
+          209
+        ],
+        "image": "",
+        "imagePrompt": "Paul Atreides standing elevated in a beam of golden light addressing thousands of kneeling Fremen warriors inside a colossal underground temple, monumental scale --ar 16:9",
+        "videoPrompt": "Grand sweeping crane shot pulling back from Paul as thousands of Fremen raise their Crysknives in thunderous unison"
+      }
+    ],
+    "10": [
+      {
+        "id": 613,
+        "heading": "EXT. MUR DU BOUCLIER & PLAINE D'ARRAKEEN - TEMPÊTE",
+        "synopsis": "L'Empereur Shaddam IV pose son vaisseau monumental à Arrakeen pour écraser la révolte. Paul déclenche les ogives atomiques familiales qui pulvérisent le Mur du Bouclier : la tempête de Coriolis déferle, suivie d'une charge apocalyptique de dizaines de vers géants montés par les Fremen.",
+        "dialogue": "PAUL\nQue la tempête entre. Faites sauter le Mur du Bouclier !",
+        "conflict": "Frapper l'Empereur avant que les Grandes Maisons en orbite ne puissent intervenir.",
+        "beatType": "confrontation",
+        "locationId": 305,
+        "characterIds": [
+          201,
+          202,
+          204,
+          208,
+          209
+        ],
+        "image": "",
+        "imagePrompt": "Three colossal atomic shockwaves shattering the mountain Shield Wall of Arrakeen as giant sandworms charge out of a wall of golden dust toward imperial legions --ar 16:9",
+        "videoPrompt": "Thunderous wide tracking shot of giant sandworms surging side by side into the imperial battlefield through swirling golden sand"
+      }
+    ],
+    "11": [
+      {
+        "id": 614,
+        "heading": "INT. SALLE DU TRÔNE IMPÉRIAL - ARRAKEEN - JOUR",
+        "synopsis": "Les Fremen prennent la salle du trône. Paul exécute froidement le Baron Harkonnen (« Bonjour, grand-père ») et somme l'Empereur de lui céder le trône. Feyd-Rautha s'avance comme champion impérial. Un duel au couteau brutal, sans musique, s'engage au centre de la salle. Grièvement blessé, Paul feinte et transperce Feyd-Rautha de son propre Krys.",
+        "dialogue": "FEYD-RAUTHA\nQue ta lame s'écaille et se brise.\n\nPAUL\nQue la tienne s'écaille et se brise.\n\nFEYD-RAUTHA\n(en expirant, admiratif)\nBien joué, Atreides…",
+        "conflict": "Ultime affrontement entre le Héros et son Ombre pour le contrôle absolu de l'Imperium.",
+        "beatType": "confrontation",
+        "locationId": 306,
+        "characterIds": [
+          201,
+          202,
+          205,
+          206,
+          207,
+          208
+        ],
+        "image": "",
+        "imagePrompt": "Intense knife duel between Paul Atreides and Feyd-Rautha in the center of a vast stark imperial throne room, dramatic cold daylight against raging orange sandstorm outside --ar 16:9",
+        "videoPrompt": "Tight kinetic steadicam circling Paul and Feyd-Rautha trading lethal silent knife strikes in the imperial throne room"
+      }
+    ],
+    "12": [
+      {
+        "id": 615,
+        "heading": "INT. SALLE DU TRÔNE / EXT. DUNES D'ARRAKIS - FIN DU JOUR",
+        "synopsis": "Pour s'emparer légalement du trône, Paul demande la main de la Princesse Irulan ; l'Empereur s'agenouille et embrasse sa chevalière. Blessée à mort dans sa confiance, Chani quitte la salle. Lorsque les Grandes Maisons en orbite refusent l'ascension de Paul, celui-ci donne l'ordre à Stilgar d'embarquer les Fremen vers les étoiles. Seule dans le désert, Chani plante un marteur et attend son ver.",
+        "dialogue": "STILGAR\nQue faisons-nous des Grandes Maisons en orbite, Muad'Dib ?\n\nPAUL\nMène-les au paradis.\n\nJESSICA (V.O.)\nAinsi commence la Guerre Sainte.",
+        "conflict": "Victoire totale de l'Empereur Muad'Dib ; défaite intime et tragique de Paul et Chani.",
+        "beatType": "rupture",
+        "locationId": 302,
+        "characterIds": [
+          201,
+          202,
+          203,
+          204,
+          207,
+          208
+        ],
+        "image": "",
+        "imagePrompt": "Final wide shot of Chani standing alone and defiant on an endless golden desert dune at sunset, holding maker hooks as imperial transports ascend into the sky --ar 16:9",
+        "videoPrompt": "Slow pull-back from Chani's tear-streaked defiant face on the dune as a giant sandworm approaches on the horizon"
+      }
+    ]
+  },
+  "moodboard": [
+    {
+      "id": 701,
+      "title": "Ocre & Épice (Arrakis Nord)",
+      "note": "Lumière brûlante rasante, grain 65mm, silhouettes minuscules face aux dunes monumentales.",
+      "color": "#d97706"
+    },
+    {
+      "id": 702,
+      "title": "Soleil Noir Infrarouge (Giedi Prime)",
+      "note": "Noir et blanc radical sans aucune teinte chaude — déshumanisation totale des Harkonnen.",
+      "color": "#111827"
+    },
+    {
+      "id": 703,
+      "title": "Bleu Cobalt de l'Eau de Vie",
+      "note": "Unique touche froide électrique au cœur des cavernes ocre : éveil de la prescience.",
+      "color": "#0284c7"
+    },
+    {
+      "id": 704,
+      "title": "Brutalisme Impérial (Arrakeen)",
+      "note": "Acier sombre, verre monumental, symétrie écrasante opposée à la fluidité organique du sable.",
+      "color": "#64748b"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "happyscenar-desktop",
+  "version": "1.5.8",
+  "private": true,
+  "description": "HappyScenar Desktop — Studio Scénario & Réalisation multiplateforme (Windows, macOS, Linux) propulsé par Tauri v2",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "sync:web": "python3 scripts/sync_web.py"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.5.0"
+  }
+}

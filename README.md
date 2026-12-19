@@ -15,10 +15,22 @@ Version logiciel natif multiplateforme (**Windows**, **macOS Apple Silicon & Int
 ```text
 HappyScenar-Desktop/
 ├── web/                              ← Cœur applicatif HappyScenar (HTML / CSS / JS)
-│   └── js/00-platform-bridge.js      ← Pont natif Tauri v2 (Ctrl+S/O, fichiers, fenêtre)
+│   ├── js/boot.js                    ← Chargeur ordonné des 76 modules
+│   ├── js/00-storage.js              ← IndexedDB (HJStore)
+│   ├── js/00-platform-bridge.js      ← Pont natif Tauri v2 (Ctrl+S/O, fichiers, fenêtre)
+│   ├── js/core/                      ← persistance, import/export, Drive (ex-02)
+│   ├── js/features/                  ← assets, analyse d'images, CRUD scènes/persos/moodboard
+│   ├── js/ui/                        ← navigation & rendu des vues (ex-02)
+│   ├── js/characters/ audio/ studio/ dialogues/ (ex-04, ex-05)
+│   ├── js/writing/                   ← modes d'écriture (ex-07)
+│   ├── js/bible/ theater/            ← bible des entités & théâtre 3D (ex-08a, ex-08b)
+│   ├── js/production/                ← dossier PDF, découpage, thèmes (ex-12)
+│   └── js/13..16                     ← modules fonctionnels (inchangés)
 ├── src-tauri/                        ← Backend Rust Tauri v2 + icônes + capabilities
 ├── scripts/sync_web.py               ← Resynchronise web/ depuis le repo HappyScenar
-└── .github/workflows/build-desktop.yml ← Compilation auto Windows / macOS / Linux
+├── tests/ + playwright.config.ts     ← Smoke tests Playwright (npm test)
+├── ARCHITECTURE.md                   ← Carte des modules & règles du projet
+└── .github/workflows/                ← build-desktop.yml + test-web.yml (tests avant build)
 ```
 
 ## Obtenir les installateurs en 1 clic (sans rien installer localement)

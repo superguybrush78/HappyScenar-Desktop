@@ -57,10 +57,11 @@ vers ses modules extraits.
 4. **Clés de stockage stables** : `herosJourneyDataV29`, `hj_v147_*`, `hj_v149_*`
    etc. ne doivent jamais être renommées (données utilisateurs).
 5. **Taille limite** : viser < 600 lignes par module. Restent aujourd'hui au-delà :
-   `studio/shot-3d-studio.js` (1324), `dialogues/dialogue-studio.js` (868),
-   `characters/spstudio-creator.js` (961), `production/themes.js` (726),
-   `production/scene-badges.js` (624), `writing/free-write.js` (708) —
-   candidats à un second découpage une fois la Phase 3 validée.
+   `studio/shot-3d-studio.js` (960), `characters/spstudio-creator.js` (739, fonction
+   SVG monolithique), `characters/avatar-generator.js` (813), `bible/loc-studio-3d.js`
+   (726), `production/themes.js` (656), `production/decoupage-plans.js` (624),
+   `audio/music-engine.js` (608) — à découper lors d'un refactoring fonctionnel,
+   pas par simple déplacement (fonctions longues sans seams clairs).
 6. **Ordre des sections préservé** : les modules d'un même ex-fichier sont chargés
    dans l'ordre original des sections (les patchs `const _vNN_...` à l'ancienne
    s'exécutent au chargement dans le même ordre qu'avant).

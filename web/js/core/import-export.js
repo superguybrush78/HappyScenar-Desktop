@@ -66,7 +66,19 @@
             } else {
                 try {
                     const imported = JSON.parse(content);
-                    if (imported.characters && imported.scenes) {
+                    const hasExistingProject = Boolean(
+                        appState && appState.scenes &&
+                        Object.keys(appState.scenes).some(k => Array.isArray(appState.scenes[k]) && appState.scenes[k].length > 0)
+                    );
+                    if (isHappyMonkeyReturnPayload(imported)) {
+                        if (hasExistingProject) {
+                            const st = mergeHappyMonkeyIntoState(imported);
+                            showToast(`🔄 Retour HappyMonkey fusionné (12 étapes préservées) : +${st.addedChars} perso(s), +${st.addedLocs} lieu(x), +${st.addedScenes} scène(s), ${st.enrichedDialogues} réplique(s) ajoutée(s) !`, 6000);
+                        } else {
+                            applyImportedState(normalizeNativeHappyMonkeyToHs(imported));
+                            showToast("🕹️ Projet HappyMonkey importé dans HappyScenar !");
+                        }
+                    } else if (imported.characters && imported.scenes) {
                         applyImportedState(imported);
                         showToast("📂 Projet JSON chargé avec succès !");
                     } else {

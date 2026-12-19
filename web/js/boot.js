@@ -5,6 +5,7 @@
         "js/01-data-knowledge.js",
         "js/core/persistence.js",
         "js/core/import-export.js",
+        "js/bridge/happymonkey-return.js",
         "js/core/drive.js",
         "js/features/assets.js",
         "js/features/image-analysis.js",

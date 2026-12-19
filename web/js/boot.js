@@ -4,6 +4,8 @@
     const MODULES = [
         "js/01-data-knowledge.js",
         "js/core/persistence.js",
+        "js/core/import-export.js",
+        "js/core/drive.js",
         "js/02-state-core.js",
         "js/03-animatic-exports.js",
         "js/04-characters-spstudio.js",

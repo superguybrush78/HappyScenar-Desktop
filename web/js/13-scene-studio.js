@@ -1,4 +1,4 @@
-// HappyScenar — 13-scene-studio-v144.js : Studio Scène (12 archétypes), Qualité Inspecteur & Pluralité Rythme (V144)
+// HappyScenar — 13-scene-studio.js : Studio Scène (12 archétypes), Qualité Inspecteur & Pluralité Rythme (V144)
 
     // =========================================================================
     // V144 : QUALITÉ & PLURALITÉ DES SCÈNES (12 ARCHÉTYPES, DOCTEUR & RADAR)

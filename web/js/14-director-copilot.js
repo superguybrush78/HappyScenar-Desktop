@@ -1,4 +1,4 @@
-// HappyScenar — 14-director-copilot-v145.js : Copilote Réalisateur (Plan, Lumière, Caméra, Prompts 1-Clic & Aide Scénario)
+// HappyScenar — 14-director-copilot.js : Copilote Réalisateur (Plan, Lumière, Caméra, Prompts 1-Clic & Aide Scénario)
 (function () {
     const DC_LIGHTING_SETUPS = [
         {

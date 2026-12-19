@@ -1,0 +1,33 @@
+name: Test HappyScenar Web (smoke)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install npm dependencies
+        run: npm install
+
+      - name: Install Chromium for Playwright
+        run: npx playwright install --with-deps chromium
+
+      - name: Serve web/ statically
+        run: |
+          npx --yes serve web -l 8080 &
+          sleep 3
+
+      - name: Run smoke tests
+        run: npx playwright test

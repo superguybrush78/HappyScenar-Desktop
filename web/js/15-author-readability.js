@@ -1,4 +1,4 @@
-// HappyScenar — 15-author-readability-v147.js : Lisibilité Auteur (Header/Topbar sans débordement, Commutateur Auteur/Prod, Plan allégé & actes repliables, Fil d'Ariane, Inspecteur 2 onglets, Focus serein & Mode Lecture continue)
+// HappyScenar — 15-author-readability.js : Lisibilité Auteur (Header/Topbar sans débordement, Commutateur Auteur/Prod, Plan allégé & actes repliables, Fil d'Ariane, Inspecteur 2 onglets, Focus serein & Mode Lecture continue)
 (function () {
     const READ_TONE_KEY = 'hj_v147_read_tone';
     const READ_SIZE_KEY = 'hj_v147_read_size';

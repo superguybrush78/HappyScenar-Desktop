@@ -7,9 +7,12 @@
     "tauri": "tauri",
     "dev": "tauri dev",
     "build": "tauri build",
-    "sync:web": "python3 scripts/sync_web.py"
+    "sync:web": "python3 scripts/sync_web.py",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed"
   },
   "devDependencies": {
+    "@playwright/test": "^1.49.0",
     "@tauri-apps/cli": "^2.5.0"
   }
 }

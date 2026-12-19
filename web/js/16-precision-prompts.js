@@ -1,4 +1,4 @@
-// HappyScenar — 16-precision-prompts-v149.js : Prompts IA Ultra-Précis (Bible : Persos, Lieux, Objets, Faits + Scènes + Hub Fin de Chaîne) & Copie 1-Clic
+// HappyScenar — 16-precision-prompts.js : Prompts IA Ultra-Précis (Bible : Persos, Lieux, Objets, Faits + Scènes + Hub Fin de Chaîne) & Copie 1-Clic
 (function () {
     const ENGINE_KEY = 'hj_v149_prompt_engine';
     const PREVIEW_TAB_KEY = 'hj_v149_prompt_tab';

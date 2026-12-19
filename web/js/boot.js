@@ -3,6 +3,7 @@
 (async function () {
     const MODULES = [
         "js/01-data-knowledge.js",
+        "js/core/persistence.js",
         "js/02-state-core.js",
         "js/03-animatic-exports.js",
         "js/04-characters-spstudio.js",
@@ -15,10 +16,10 @@
         "js/10-moodboard-wall.js",
         "js/11-access-camera-prompts.js",
         "js/12-production-themes.js",
-        "js/13-scene-studio-v144.js",
-        "js/14-director-copilot-v145.js",
-        "js/15-author-readability-v147.js",
-        "js/16-precision-prompts-v149.js"
+        "js/13-scene-studio.js",
+        "js/14-director-copilot.js",
+        "js/15-author-readability.js",
+        "js/16-precision-prompts.js"
     ];
 
     try {

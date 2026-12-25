@@ -141,6 +141,9 @@
             <button type="button" class="pd-item is-primary" onclick="closeProjectDrawer(); exportProjectJSON();">
                 <span>💾 Sauver le projet</span><span class="pd-item-sub">.json</span>
             </button>
+            <button type="button" class="pd-item" onclick="closeProjectDrawer(); exportForHappyMonkey();" title="Exporte le scénario pour HappyMonkey (Studio Point & Click). Dans HappyMonkey : modale Suite Happy → Nouveau depuis .json ou Synchroniser.">
+                <span>🐒 Envoyer vers HappyMonkey</span><span class="pd-item-sub">Point &amp; Click</span>
+            </button>
             <button type="button" class="pd-item pro-only-tool" onclick="closeProjectDrawer(); openDriveModal();">
                 <span><span class="api-status-dot" id="driveDot"></span> 🗂️ Google Drive</span><span class="pd-item-sub">.md</span>
             </button>

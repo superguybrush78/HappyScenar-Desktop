@@ -527,3 +527,19 @@
 
     window.isHappyMonkeyReturnPayload = isHappyMonkeyReturnPayload;
     window.mergeHappyMonkeyIntoState = mergeHappyMonkeyIntoState;
+
+    // --- ALLER : HappyScenar → HappyMonkey ---
+    function exportForHappyMonkey() {
+        if (!appState || !appState.title) { showToast("Aucun projet à envoyer.", 5000); return; }
+        const data = JSON.parse(JSON.stringify(appState));
+        data._exportedFrom = 'HappyScenar';
+        const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `${appState.title.toLowerCase().replace(/[^a-z0-9]+/g, '_')}_pour_happymonkey.json`;
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(url), 2000);
+        showToast("🐒 Fichier HappyMonkey prêt ! Dans HappyMonkey : modale Suite Happy → « Nouveau depuis .json » (ou « Synchroniser .json » si le jeu existe déjà).", 9000);
+    }
+    window.exportForHappyMonkey = exportForHappyMonkey;
